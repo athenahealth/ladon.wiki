@@ -24,15 +24,11 @@ This page describes the primary differences between the Ladon Beta and it's subs
 
 - Support for `Flags`: a solution for specifying arguments to Automations, requiring explicit defaults
 - `Graph`s and `FiniteStateMachine`s as first-class citizens (as opposed to implicit graphs as used in the Beta)
-
+  - `starting_page` no longer used; your `ModelAutomation`s must build a `FiniteStateMachine` to use as the `model`. When your automation builds its model, it should create it with a starting state, etc. The `ladon-watir` gem may provide the groundwork for this.
 
 ## Renames / Replacements
 
-- `Ladon::Core::TestBase` replaced with `Ladon::Automator::ModelAutomation`; these are roughly equivalent, though `Automation` and `ModelAutomation` provide a lot more flexibility than `TestBase` ever had.
-
-
-
-- `starting_page` no longer used; now you must specify the `model` your `ModelAutomation` will use. You build this model however you want such that it is ready for your automation to use (including giving it a starting state)
+- `Ladon::Core::TestBase` replaced with `Ladon::Automator::ModelAutomation`; these are roughly equivalent, but `Automation` and `ModelAutomation` provide a lot more flexibility than `TestBase` ever had.
 
 
 
