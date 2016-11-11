@@ -29,6 +29,7 @@ This page describes the primary differences between the Ladon Beta and it's subs
 - The logging built into `Automation` and `ModelAutomation` now includes convenience methods for making log statements at the defined levels.
   - No more calling `@logger.log('your message here', level: :INFO)` -- now it's as easy as `@logger.debug('your message here')`
 - As mentioned above, call `@timer.for('name for timing entry') { # whatever block activity to time }` to record how long something takes to execute
+- Every `Automation` requires a `Ladon::Automator::Config` to be initialized; these configs should provide everything your automation needs to start up
 
 ## Renames / Replacements
 
