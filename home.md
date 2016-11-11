@@ -1,3 +1,3 @@
 # Ladon
 
-[Transition Guide](beta transition guide)
+[Transition Guide](beta-transition-guide)
