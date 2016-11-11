@@ -19,12 +19,16 @@ This page describes the primary differences between the Ladon Beta and it's subs
 - No more `engine.rb` or `harness.rb` (see above, "Running Ladon scripts")
 - No more `@test_run`. Your `Automation`s and `ModelAutomation`s **are** your `@test_run` when they're running. That means `assert`, `log`, etc., are all methods to be called on your automation itself
   - `State`s (or Page Objects, as we called them in the Beta) do not have built-in access to a `@test_run` anymore. You **can** opt to give your States access to your Automation, but you should seriously consider whether or not you want your model to have power over your automation.
+- No more `start_timer` or `finish_timer` methods; `@timer` now has a single `for(name)` method that takes a block and automatically records its start and end times
 
 ## 1.0 New Features & Additions
 
 - Support for `Flags`: a solution for specifying arguments to Automations, requiring explicit defaults
 - `Graph`s and `FiniteStateMachine`s as first-class citizens (as opposed to implicit graphs as used in the Beta)
   - `starting_page` no longer used; your `ModelAutomation`s must build a `FiniteStateMachine` to use as the `model`. When your automation builds its model, it should create it with a starting state, etc. The `ladon-watir` gem may provide the groundwork for this.
+- The logging built into `Automation` and `ModelAutomation` now includes convenience methods for making log statements at the defined levels.
+  - No more calling `@logger.log('your message here', level: :INFO)` -- now it's as easy as `@logger.debug('your message here')`
+- As mentioned above, call `@timer.for('name for timing entry') { # whatever block activity to time }` to record how long something takes to execute
 
 ## Renames / Replacements
 
