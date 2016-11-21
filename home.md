@@ -14,7 +14,7 @@
 
 **Note:** every `Table of Contents` you encounter on this wiki is also a suggestion of the order in which you should read the sections to which they link. ;)
 
-##  Repository Structure
+###  Repository Structure
   
    - `bin/`: Contains useful executables that are installed onto your path when installing the Ladon framework gem.
    - `lib/`: Contains the Ladon framework source code.
