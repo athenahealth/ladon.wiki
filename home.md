@@ -11,7 +11,7 @@
 3. [Running Ladon](running-ladon) - Describes how to run Ladon automations to exercise your software
 4. [Contributing to Ladon](contributing-to-ladon) - Describes the project itself from a core development perspective. Contributions welcome!
 
-**Note:** *every* `Table of Contents` you encounter on this wiki is also a suggestion of the order in which you should read the sections to which they link. ;)
+**Note:** every `Table of Contents` you encounter on this wiki is also a suggestion of the order in which you should read the sections to which they link. ;)
 
 ##  Repository Structure
   
