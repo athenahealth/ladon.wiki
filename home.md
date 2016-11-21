@@ -14,7 +14,7 @@
 
 **Note:** every `Table of Contents` you encounter on this wiki is also a suggestion of the order in which you should read the sections to which they link. ;)
 
-####  Repository Structure
+###  Repository Structure
   
    - `bin/`: Contains useful executables that are installed onto your path when installing the Ladon framework gem.
    - `lib/`: Contains the Ladon framework source code.
@@ -24,10 +24,10 @@
    - `CHANGELOG`: Per-version framework revision log.
    - `CONTRIBUTING.md`: Specifies the requirements for contributing to the Ladon framework. See the "Contributing to Ladon" section above for complete details.
 
-## Credits
+### Credits
 
 Ladon was architected and implemented at **athenahealth** by [Snow](https://github.com/imjonsnooow).
 
-## License
+### License
 
 See [LICENSE.txt](LICENSE.txt) for authoritative licensing details.   
