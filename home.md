@@ -11,6 +11,16 @@
 3. [Running Ladon](running-ladon) - Describes how to run Ladon automations to exercise your software
 4. [Contributing to Ladon](contributing-to-ladon) - Describes the project itself from a core development perspective. Contributions welcome!
 
+##  Repository Structure
+  
+   - `bin/`: Contains useful executables that are installed onto your path when installing the Ladon framework gem.
+   - `lib/`: Contains the Ladon framework source code.
+   - `spec/`: RSpec BDD-style test implementations for the Ladon framework `lib/` code.
+   - `README.md`: The project's README, you rascal. You knew that.
+   - `LICENSE.txt`: Authoritative licensing details. 
+   - `CHANGELOG`: Per-version framework revision log.
+   - `CONTRIBUTING.md`: Specifies the requirements for contributing to the Ladon framework. See the "Contributing to Ladon" section above for complete details.
+
 ## Credits
 
 Ladon was architected and implemented at **athenahealth** by [Snow](https://github.com/imjonsnooow).
