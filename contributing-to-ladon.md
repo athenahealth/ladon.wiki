@@ -1,7 +1,5 @@
 # Contributing to Ladon
 
-# Contributing to Ladon
-
 ## Prerequisites
 1. Understand Ruby basics
 2. Read the [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide)
