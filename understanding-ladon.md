@@ -6,7 +6,7 @@ To achieve these end goals, Ladon establishes a development approach involving t
 1. Model-driven Design
 2. Model-driven Automation
 
-That's the most I really want to put on the "Understanding Ladon" front page. **Read the pages laid out below for more complete information on these topics.**
+**Read the pages laid out below for complete information on these topics.**
 
 ## Table of Contents
 
