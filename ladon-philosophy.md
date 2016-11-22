@@ -6,7 +6,7 @@ This isn't for any lack of desire and effort on either side, so there must be a 
 
 **The Ladon Philosophy**: how we *construct and maintain* our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
 
-## The Problem
+## The Environment
 
 We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt. We hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
 
@@ -42,7 +42,7 @@ This post was published in April 2015. *This is recent guidance, not a relic fro
 
 It is obvious that we, as an industry, are missing something here. Somehow, we're capable of knowing everything there is to know about the people using our software, but we *just can't seem to understand our software itself.* Google's rationalization of forgoing end-to-end testing reveals the underlying problem: we don't understand our software well enough to test it legitimately. And if we don't test the software, we can't know that it works, plain and simple.
 
-## The Solution
+## The Problem We Must Solve
 
 Cutting to the chase: you've heard of writing testable code. What about writing testable products? As Google's post claims, end-to-end testing is hard. Why is that? We have not attempted to address this challenge; we have merely identified it and walked away from it.
 
@@ -53,10 +53,18 @@ Why shouldn't we be able to end-to-end test our software? End-to-end tests simul
 
 Either your product is testable and your tests suck, or you have an untestable product. The truth lies somewhere in the middle: there is a symbiotic relationship between a software solution and its tests, where the limiting factor of test quality is the design quality of the solution itself. We see this as obvious at the "unit test" level: if your "unit" does not exist without integrations, it is of course going to be hard to unit test. There is nothing different about writing and testing the top-level of a software product.
 
-To put this in simpler terms, we write our tests in the language of the product under test. At the unit level, you call a specific method and expect a specific return value. The more complicated it is to structure that method call, the more complicated our test, making test design, maintenance, and execution more difficult.
+To put this in simpler terms, your code is a **model** of your software solution. Unit tests leverage that model directly to speak the solution's "native language" and implement semantic tests. Consequently, the more complicated your code/model, the more complicated the relevant test will be.
 
-So, what is the language we use to write end-to-end tests? It turns out, we rarely use the language of the product itself -- in fact, the notion that you *can* write these tests in such a language is almost entirely unprecedented, for one super simple reason: **we don't write architecture; we let architecture arise implicitly from the implementation.**
+Where unit tests are implementation-level tests, end-to-end tests are architecture-level tests. What is the model we use to write end-to-end tests? It turns out, we don't codify architecture! The notion that you *can* write these tests in such a language is almost entirely unprecedented, for one super simple reason: **we don't write architecture; we let architecture arise implicitly from the implementation.**
 
-Think about this for a second: we implement solutions, but we rarely codify the architecture. If you don't have your architecture codified, how can you express your tests in that non-existent language? You can't, and this leads to end-to-end tests which are written in terms of the implementation, or worse, in terms of a DSL that is entirely disparate from the language your product exposes to your users.
+Think about this for a second: we implement solutions, but we rarely codify the architecture. If you don't have your architecture codified, how can you express your tests in that non-existent model language? You can't, and this leads to end-to-end tests which are written in terms of the implementation or in terms of a DSL that is entirely disparate from the language your product exposes to your users, neither of which is a sustainable or reasonable solution.
 
-Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations. 
+## The Solution
+
+Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations.
+
+The Ladon framework consists of two components: `Modeler` and `Automator`, and their names **are** semantically accurate:
+* `Modeler` establishes an approach to building architecture models as **graph representations**
+* `Automator` establishes an approach to scripting automated interaction with software via architecture models created using `Modeler`
+
+The codification of our architecture(s) will give us a "native language" to use when talking and reasoning about these complicated software systems we design. The automations we script through these architectures will be stronger and more reliable for it. The end goal is better software, through explicit architecture design that enables us to truly "know" our products.
