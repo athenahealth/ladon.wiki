@@ -1,15 +1,21 @@
 # Ladon Installation Guide
 
-TODO: update when Ladon is available as a public Ruby gem. Once Ladon is open sourced, installation will be simple: `gem install ladon` command.
+This is a guide on how to install the Ladon framework.
 
-Until then, you will have to clone this repo and build/install the gem manually. This is simple to do:
+**Note:** Ladon will be published as a `gem` once it is publicly released. Until then, you will have to clone this repo and build/install the gem manually. 
+
+## Manual Install
+
+This is simple to do.
 
 1. Install Ruby 2.1+
 2. Clone this repository and `cd` into your checkout directory
 4. **Build** the Ladon gem: `gem build ladon.gemspec`
 5. **Install** the built Ladon gem: `gem install ladon-1.0.0.gem`
 
-To confirm you've successfully installed Ladon:
+## Validating an Install
+
+ To confirm you've successfully installed Ladon:
 
 1. start a Ruby interpreter: `irb`
 2. In your `irb` session, run: `require 'ladon'`
