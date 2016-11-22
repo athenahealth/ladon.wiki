@@ -4,19 +4,30 @@ If there's one thing we and our users agree upon, it is that software is **compl
 
 This isn't for any lack of desire and effort on either side, so there must be a breakdown somewhere in our processes. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. Yet the conflict between user and creator persists.
 
+**The Ladon Philosophy**: how we *construct and maintain* our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
+
 ## The Problem
 
-We who create software need to accept a hard truth: our industry optimizes for revenue rather than result. Look no further than the aforementioned methodologies businesses frequently adopt: we hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
+We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt: we hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
 
-Moving faster isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like? When the car starts fishtailing, the answer is not to speed up; it is critical to realize that you were *probably moving too fast in the first place.* We've become so fixated on moving faster that we as a industry have given little consideration to the notion of moving smarter.
+Moving faster isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like? When the car starts fishtailing, the answer is not to speed up; it is critical to realize that you were *probably moving too fast in the first place.* Businesses in our industry love to create philosophies and mission statements and catchphrases that emphasize how much love we have for our users, but no one is particularly keen on putting their money and their mouths in the same location.
 
-The **Ladon philosophy** is simple: how we *construct and maintain* our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our complete inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. We need to move smarter.
-
-
-
-
+**We need to move smarter.**
 
 ## The Symptoms
+
+There's no point in trying to point out a problem if you don't have any evidence that the problem exists. I don't think any reasonable person in our industry would claim our software is perfect, but consider the wealth of flaws and issues we send downstream to our users:
+* Bugs
+* Security vulnerabilities (and breaches!)
+* Undocumented software
+* Undocumented user experience
+* Rapid, unpredictable, and often significant UX-breaking changes
+* Untested software
+* Regressions
+* Slow fixes
+* Disastrous customer support
+
+## The Root Cause
 
 
 
