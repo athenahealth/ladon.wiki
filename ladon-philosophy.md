@@ -19,13 +19,13 @@ Moving faster isn't inherently evil or wrong, but agility is meaningless in the 
 There's no point in trying to point out a problem if you don't have any evidence that the problem exists. I don't think any reasonable person in our industry would claim our software is perfect, but consider the wealth of flaws and issues we send downstream to our users:
 * Bugs
 * Security vulnerabilities (and breaches!)
-* Undocumented software
-* Undocumented user experience
+* Undocumented products and UX
 * Rapid, unpredictable, and often significant UX-breaking changes
+* Slow, overburdened, and/or ineffective customer support
+  * Often worse for the "little" user ($$$)
 * Untested software
 * Regressions
 * Slow fixes
-* Disastrous customer support
 
 ## The Root Cause
 
