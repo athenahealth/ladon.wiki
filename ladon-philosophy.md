@@ -30,17 +30,15 @@ These problems are cornerstones of the software consumption experience -- even i
 
 ## The Root Cause
 
-Can you think of a reason why a user should know about any of the listed symptoms before the vendor? Every last one of those issues is rooted in a lack of knowledge about our software. We **must** be able to reason about our software and determine these issues before they hit the users.
-
-The issues above aren't unique to software: planes, trains, and automobiles can also suffer from any and all of the issues listed. What is the fundamental difference between those industries and our own? It's simple: the "kiddie gloves" are off for those industries. The software industry is still in its relative infancy and is poorly understood by regulators and users alike, whereas each of these transportation industries are a hundred years or more older, and face stricter control and oversight.
+Why should a user ever discover one of the listed symptoms before the vendor? The issues above aren't unique to software: planes, trains, and automobiles can also suffer from any and all of the issues listed. The difference between those industries and our own is simple: the "kiddie gloves" are off for those industries. The software industry is still in its relative infancy and is poorly understood by regulators and users alike, whereas each of these transportation industries are a hundred years or more older, and face stricter regulation and greater user expectations.
 
 > Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
 
-**Don't believe me?** Consider the requirements to sell an automobile in the US: the manufacturer **MUST** design and build the vehicle and put it through crash safety tests. The tests MUST indicate the achievement of certain standards before the manufacturer can legally sell the vehicle. Now, consider our industry: crash testing is a type of end-to-end testing. The torchbearer of our industry, Google, released a blog post call [Just Say No to More End-to-End Tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html). 
+Consider this: to sell a car in the US, the manufacturer **MUST** design and build the vehicle and put it through crash safety tests. The tests MUST indicate a certain safety and quality level before the manufacturer can legally sell the vehicle. Contrast this with our industry: our torchbearer (Google) released a blog post call [Just Say No to More End-to-End Tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html). 
 
-This post was published in April 2015. *This is recent guidance, not a relic from an ancient time past.* The post effectively argues that end-to-end testing is hard to do in a way that delivers actionable results, so we should instead focus on **unit testing**, which is faster, more manageable, and more practical. The problem here should be obvious to anyone: Google says we should do the software equivalent of foregoing crash tests because it is easier to make sure the wheels are in fact round.
+*This post was published in April 2015, not sometime in 2004 or something.* The post argues that end-to-end testing is hard to do in a way that delivers actionable results, so we should instead focus on **unit testing**, which is faster, more manageable, and more practical. The fallacy here should be obvious to anyone: Google says we should do the software equivalent of foregoing crash tests because it is easier to make sure the wheels are in fact round.
 
-It is obvious that we, as an industry, are missing something here. Somehow, we're capable of knowing everything there is to know about the people using our software, but we *just can't seem to understand our software itself.* Google's rationalization of forgoing end-to-end testing reveals the underlying problem: we don't understand our software well enough to test it legitimately. And if we don't test the software, we can't know that it works, plain and simple.
+We're missing something here. The rationalization of forgoing end-to-end testing reveals the underlying problem: we don't understand our software well enough to test it legitimately. And if we don't test the software, we can't know that it works, plain and simple.
 
 ## The Problem We Must Solve
 
