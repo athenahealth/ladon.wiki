@@ -8,11 +8,11 @@ This isn't for any lack of desire and effort on either side, so there must be a 
 
 ## The Problem
 
-We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt: we hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
+We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt. We hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
 
-Moving faster isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like? When the car starts fishtailing, the answer is not to speed up; it is critical to realize that you were *probably moving too fast in the first place.* Businesses in our industry love to create philosophies and mission statements and catchphrases that emphasize how much love we have for our users, but no one is particularly keen on putting their money and their mouths in the same location.
+Moving faster isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like or can't use? When the car starts fishtailing, the answer is not to speed up -- rather, it is critical to realize that you were *probably moving too fast in the first place.* 
 
-**We need to move smarter.**
+Businesses in our industry love to create philosophies and mission statements and catchphrases that emphasize how much love we have for our users, but no one is particularly keen on putting their money and their mouth in the same location. We need to stop treating users as guinea pigs, and **we need to move smarter.**
 
 ## The Symptoms
 
@@ -30,11 +30,11 @@ These problems are cornerstones of the software consumption experience -- even i
 
 ## The Root Cause
 
-As alluded to earlier, it's all about understanding the systems we write. Can you think of a reason why users should know about any of the listed symptoms before we do? Every last one of those issues is rooted in a lack of knowledge about our software; we **must** be able to reason about our software and determine these issues before they hit the users.
+Can you think of a reason why a user should know about any of the listed symptoms before the vendor? Every last one of those issues is rooted in a lack of knowledge about our software. We **must** be able to reason about our software and determine these issues before they hit the users.
 
 > Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
 
-The issues above aren't unique to software, by the way: planes, trains, and automobiles can also from any and all of the issues listed. What is the fundamental difference between the industries behind those products, and our own? Very simply put, it is that the "kiddie gloves" are off for those industries. The software industry is still in its relative infancy and is poorly understood by regulators and users alike, whereas each of these transportation industries are a hundred years or more older, and face stricter control and oversight.
+The issues above aren't unique to software: planes, trains, and automobiles can also suffer from any and all of the issues listed. What is the fundamental difference between those industries and our own? It's simple: the "kiddie gloves" are off for those industries. The software industry is still in its relative infancy and is poorly understood by regulators and users alike, whereas each of these transportation industries are a hundred years or more older, and face stricter control and oversight.
 
 **Don't believe me?** Consider the requirements to sell an automobile in the US: the manufacturer **MUST** design and build the vehicle and put it through crash safety tests. The tests MUST indicate the achievement of certain standards before the manufacturer can legally sell the vehicle. Now, consider our industry: crash testing is a type of end-to-end testing. The torchbearer of our industry, Google, released a blog post call [Just Say No to More End-to-End Tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html). 
 
