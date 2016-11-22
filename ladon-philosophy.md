@@ -22,8 +22,11 @@ There's no point in trying to point out a problem if you don't have any evidence
 * Untested software
 * Security vulnerabilities (and breaches!)
 * Undocumented products and UX
+* (Over)complicated products with too many features and options
 * Rapid, unpredictable, and often significant UX-breaking changes
 * Slow, overburdened, and/or ineffective customer support
+
+These problems are cornerstones of the software consumption experience -- even in the case of "pop software."
 
 ## The Root Cause
 
