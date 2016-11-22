@@ -49,13 +49,11 @@ Why shouldn't we be able to end-to-end test our software? End-to-end tests simul
 * if you can't maintain end-to-end test scripts, your users probably can't maintain their understanding of the product you're throwing at them. 
 * if the tests take a long time to run, you either aren't scaling right, or you have excessively long workflows that real users are probably not going to persevere through.
 
-Either your product is testable and your tests suck, or you have an untestable product. The truth lies somewhere in the middle: there is a symbiotic relationship between a software solution and its tests, where the limiting factor of test quality is the design quality of the solution itself. We see this as obvious at the "unit test" level: if your "unit" does not exist without integrations, it is of course going to be hard to unit test. There is nothing different about writing and testing the top-level of a software product.
+Either your product is testable and your tests suck, or you have an untestable product. The truth lies somewhere in the middle: there is a symbiotic relationship between a software solution and its tests, where the limiting factor of test quality is the design quality of the solution itself. 
 
-To put this in simpler terms, your code is a **model** of your software solution. Unit tests leverage that model directly to speak the solution's "native language" and implement semantic tests. Consequently, the more complicated your code/model, the more complicated the relevant test will be.
+To put it in simpler terms, your code is the **model** from which your product is derived. Unit tests leverage that model directly to speak the solution's "native language" and implement semantic tests. Consequently, the more complicated your code/model, the more complicated the relevant test will be.
 
-Where unit tests are implementation-level tests, end-to-end tests are architecture-level tests. What is the model we use to write end-to-end tests? It turns out, we don't codify architecture! The notion that you *can* write these tests in such a language is almost entirely unprecedented, for one super simple reason: **we don't write architecture; we let architecture arise implicitly from the implementation.**
-
-Think about this for a second: we implement solutions, but we rarely codify the architecture. If you don't have your architecture codified, how can you express your tests in that non-existent model language? You can't, and this leads to end-to-end tests which are written in terms of the implementation or in terms of a DSL that is entirely disparate from the language your product exposes to your users, neither of which is a sustainable or reasonable solution.
+Where unit tests are implementation-level tests, end-to-end tests are **architecture-level** tests. What is the model we use to write end-to-end tests? It turns out that we implement solutions, but we rarely codify the architecture. If you don't have a model of your architecture, how can you express your tests in the language of that non-existent model? You can't, which leads to end-to-end tests that suffer from all of the issues that Google has highlighted.
 
 ## The Solution
 
