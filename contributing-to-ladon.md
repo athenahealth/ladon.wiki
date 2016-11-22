@@ -13,9 +13,9 @@ If you want to make changes to Ladon, please follow [the GitHub Flow](https://gu
 
 ## Contribution Requirements
 
+- Must follow semantic versioning policy
 - Code must be clean of Rubocop violations
   - From your Ladon clone directory, run `rake rubocop` to see current violations
 - New code must be accompanied by passing test spec(s)
   - Must not cause any unintentional regressions
   - From your Ladon clone directory, run `rake spec` to run all Ladon test specs
-- Must follow semantic versioning policy
