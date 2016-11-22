@@ -38,6 +38,13 @@ As you know (since you read the documentation), `Automation`s can be designed to
 
 As the usage details above indicate, the `-f` option must be proceeded by a comma-separated list of `name:value` pairs. If you are only specifying a single flag, you do not need a comma.
 
-#### Interactive Modes
+#### Interactive Mode
 
-The `-r`, `-b`, and `-p` options are probably
+The `ladon-run` executable is not merely a tool for running a script and waiting for it to complete -- after all, there's more to working with and reasoning about software than that! This utility sports an **interactive mode**, meaning that it is capable of dropping you into an interactive debugging session at various points during the execution of the `Automation`.  In this session, you will have access to the Automation that `ladon-run` is harnessing, as well as *any component of that Automation*, including its configuration, current result data, underlying model (in the case of `ModelAutomation`s), etc. This is pretty cool.
+
+So, this is what the `-r`, `-b`, and `-p` options are designed to facilitate! 
+
+The `-r` option will drop you into **interactive mode** after all phases of the `Automation` have completed. This is primarily useful for interrogating Ladon's intermediate representation of the `Automation` result.
+
+The `-b` and `-p` options are similar; if specified, they each require a comma-separated list of `Automation` phase names. These options are for dropping you into **interactive mode** before and after specific phases are processed, respectively. For example, if you want to pause execution after a phase called `config` and before a phase called `cleanup`, you would use `-b cleanup -p config`. **Note:** if you specify an invalid phase name, it will be ignored.
+
