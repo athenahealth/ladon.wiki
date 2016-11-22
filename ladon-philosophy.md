@@ -1,6 +1,6 @@
 # Ladon Philosophy
 
-If there's one thing we agree with our users about, it is this: software is **complicated**. Sadly, that is often where the agreement ends; we rarely can find common ground on fundamental facets such as *what the software does*, *how it works*, and even *whether it works.*
+If there's one thing we and our users agree upon, it is that software is **complicated**. Sadly, that is often where the agreement ends; we rarely can find common ground on fundamental facets such as *what the software does*, *how it works*, and even *whether it works.*
 
 This isn't for any lack of desire and effort on either side, so there must be a breakdown somewhere in our processes. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. Yet the conflict between user and creator persists.
 
