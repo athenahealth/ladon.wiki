@@ -46,13 +46,17 @@ It is obvious that we, as an industry, are missing something here. Somehow, we'r
 
 Cutting to the chase: you've heard of writing testable code. What about writing testable products? As Google's post claims, end-to-end testing is hard. Why is that? We have not attempted to address this challenge; we have merely identified it and walked away from it.
 
-Why shouldn't we be able to end-to-end test our software? Because of flakiness, or time requirements, or difficulty maintaining the tests? These are poor rationalizations for laziness. 
+Why shouldn't we be able to end-to-end test our software? End-to-end tests simulate the usage of the software:
+* if you software is too flaky to test, it is probably too flaky to use. 
+* if you can't maintain end-to-end test scripts, your users probably can't maintain their understanding of the product you're throwing at them. 
+* if the tests take a long time to run, you either aren't scaling right, or you have excessively long workflows that real users are probably not going to persevere through.
 
-End-to-end tests simulate the usage of the software. 
-* If you software is too flaky to test, it is probably too flaky to use. 
-* If you can't maintain end-to-end test scripts, your users probably can't maintain their understanding of the product you're throwing at them. 
-* If the tests take a long time to run, you either aren't scaling right, or you have excessively long workflows that real users are probably not going to persevere through
+Either your product is testable and your tests suck, or you have an untestable product. The truth lies somewhere in the middle: there is a symbiotic relationship between a software solution and its tests, where the limiting factor of test quality is the design quality of the solution itself. We see this as obvious at the "unit test" level: if your "unit" does not exist without integrations, it is of course going to be hard to unit test. There is nothing different about writing and testing the top-level of a software product.
 
+To put this in simpler terms, we write our tests in the language of the product under test. At the unit level, you call a specific method and expect a specific return value. The more complicated it is to structure that method call, the more complicated our test, making test design, maintenance, and execution more difficult.
 
+So, what is the language we use to write end-to-end tests? It turns out, we rarely use the language of the product itself -- in fact, the notion that you *can* write these tests in such a language is almost entirely unprecedented, for one super simple reason: **we don't write architecture; we let architecture arise implicitly from the implementation.**
+
+Think about this for a second: we implement solutions, but we rarely codify the architecture. If you don't have your architecture codified, how can you express your tests in that non-existent language? You can't, and this leads to end-to-end tests which are written in terms of the implementation, or worse, in terms of a DSL that is entirely disparate from the language your product exposes to your users.
 
 Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations. 
