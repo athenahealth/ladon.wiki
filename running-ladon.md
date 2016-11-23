@@ -42,7 +42,7 @@ As the usage details above indicate, the `-f` option must be proceeded by a comm
 
 The `ladon-run` executable is not merely a tool for running a script and waiting for it to complete -- after all, there's more to working with and reasoning about software than that! This utility sports an **interactive mode**, meaning that it is capable of dropping you into an interactive debugging session at various points during the execution of the `Automation`.  
 
-In an **interactive mode** session, you will have access to the Automation that `ladon-run` is harnessing, as well as *any component of that Automation*, including its configuration, current result data, underlying model (in the case of `ModelAutomation`s), etc. This is pretty cool.
+During interactive mode, you have access to the Automation that `ladon-run` is harnessing, as well as *any component of that Automation*, including its configuration, current result data, underlying model (in the case of `ModelAutomation`s), etc. This is pretty nifty.
 
 This is what the `-r`, `-b`, and `-p` options are designed to facilitate! 
 
@@ -57,5 +57,6 @@ The `-b` and `-p` options are similar; if specified, they each require a comma-s
 * Enter the `target_automation` command to access the `Automation` that `ladon-run` is harnessing.
   * You can call methods on the `target_automation` as you would normally (for example, try `target_automation.result`!)
 * The **interactive mode** is facilitated via `pry`, which is the reason for `ladon` requiring it as a dependency
+  * Want to go interactive directly in your automation or model? Use a `binding.pry` statement and `ladon-run` will automatically enter interactive mode
   * Install the [pry-byebug gem](https://github.com/deivid-rodriguez/pry-byebug) to get `byebug`-style debugging features automatically in your interactive sessions!
   * Install the [pry-stack_explorer gem](https://github.com/pry/pry-stack_explorer) to get nifty call stack exploration tools automatically in your interactive sessions!
