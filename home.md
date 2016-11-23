@@ -2,8 +2,6 @@
 
 [![build status](https://gitlab.athenahealth.com/ssnow/ladon/badges/master/build.svg)](https://gitlab.athenahealth.com/ssnow/ladon/commits/master) [![coverage report](https://gitlab.athenahealth.com/ssnow/ladon/badges/master/coverage.svg)](https://gitlab.athenahealth.com/ssnow/ladon/commits/master)
 
-[Transition Guide](beta-transition-guide)
-
 ## Table of Contents
 
 1. [Understanding Ladon](understanding-ladon) - Describes the Ladon philosophy; read here for the what, why, and how.
