@@ -25,15 +25,23 @@ Modeling and software development have a special relationship. Unlike most situa
 
 However, software developers are still creating models. Think about this: we write code from which we derive a software product that can be used to do **something**. If the product is a derivative of the code, and the product is the end goal, what does that make our code? **A model!** That's right -- and for many readers, that's probably obvious. The code we write is itself a model of the system it eventually produces.
 
-Now, if our code is a model of the system it produces, it logically follows that we should be able to reason about that system via the code. This is obviously the case, right? When we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
+If our code is a model of the system it produces, it follows that we should be able to reason about that system via the code. This is obviously the case, right? When we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
 
-At a fundamental level, software development **is** the practice of modeling. 
-
-You may now be wondering, *"If coding is modeling, then what is the point of Ladon modeling?"*
+At a fundamental level, software development **is** the practice of modeling. So *if coding is modeling, then what is the point of Ladon modeling?*
 
 ### "Lossy Coding"
 
+We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.*
 
+Think about this in context: software developers control the entirety of their software product. This includes not only the code, but also the: 
+* acceptable environments for running the product
+* acceptable environments for using the product
+* features the product exposes
+* how to consume the product's features
 
-> Our ability to correctly understand and reason about something is directly tied to the quality of the models that we build.
+In other words, we control the subject, the model, and the acceptable use cases! Yet we still produce products with all of the symptoms listed on the [philosophy](ladon-philosophy) page. As stated earlier in this page:
+
+> Our ability to understand and reason about something correctly is directly tied to the quality of the models that we build.
+
+Since we construct or otherwise control every facet of our software, we control our ability to reason about our software. We should be able to test our software and detect all of these problems. We should be able to create good documentation regarding our software and how to use it. Yet, problems clearly (and frequently) slip through our tests, when we even bother to do them -- remember, sometimes it is "too hard" to test our software! :laughing:  
 
