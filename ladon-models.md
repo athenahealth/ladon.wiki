@@ -27,8 +27,13 @@ However, software developers are still creating models. Think about this: we wri
 
 Now, if our code is a model of the system it produces, it logically follows that we should be able to reason about that system via the code. This is obviously the case, right? When we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
 
-At a fundamental level, software development **is** the practice of modeling. You may now be wondering, *"If coding is modeling, then what is the point of Ladon modeling?"*
+At a fundamental level, software development **is** the practice of modeling. 
+
+You may now be wondering, *"If coding is modeling, then what is the point of Ladon modeling?"*
 
 ### "Lossy Coding"
 
+
+
 > Our ability to correctly understand and reason about something is directly tied to the quality of the models that we build.
+
