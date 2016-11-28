@@ -37,7 +37,7 @@ Since we construct and control every facet of our software and its use cases, we
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
-Ladon is based on the belief that we engage in a practice we're terming **lossy coding**. 
+Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. 
 
 In short, our models rarely capture everything about our products. Many aspects of a product are made or left implicit, rather than being explicitly codified in the model. Since our product **is** our model, such implicit model components are as important as the rest of code: if any of those implicit components are broken, the product is likely broken too. The only difference is that it is much more difficult to understand and reason about those implicit aspects, and we are thus far more likely to break them or misunderstand them.
 
