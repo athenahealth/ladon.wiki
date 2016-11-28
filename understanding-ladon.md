@@ -11,6 +11,6 @@ To attempt this, Ladon establishes a development approach involving two simple s
 ## Table of Contents
 
 1. [Ladon Philosophy](ladon-philosophy) - Discusses the rationale that drove the creation of the Ladon project
-2. [Overview: Ladon Models](ladon-models) - Discusses Ladon-style modeling and how to use it
-3. [Overview: Ladon Automations](ladon-automations) - Discusses Ladon-style automation scripting and how to use it
+2. [Overview: Ladon Models](ladon-models) - Discusses Ladon-style modeling
+3. [Overview: Ladon Automations](ladon-automations) - Discusses Ladon-style automation scripting
 4. [Case Study - Web App Testing](case-study)
