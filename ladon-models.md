@@ -13,8 +13,16 @@ There are multiple media for representing models:
 * Electronic (e.g., an atom simulator)
 * Physical (e.g., a scaled physical model of an atom)
 
-In the examples above, none of the models are actually an atom, but they all help us learn about atoms and see how they work. This has an obvious weakness, however: **our ability to correctly understand and reason about something is directly tied to the quality of the models that we build.** Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+In the examples above, none of the models are actually an atom, but they all help us learn about atoms and see how they work. 
+
+However, modeling has a major weakness: *our ability to correctly understand and reason about something is directly tied to the quality of the models that we build.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+
+It is important to be highly skilled at modeling and to review continually the quality and accuracy of our models.
 
 ## Modeling and Software Development
 
-Modeling has a special relationship with the process of creating software.
+Modeling and software development have a special relationship. Unlike most situations, in which we reactively model an existing system that we don't understand, software development is the process of creating a new **subject** for others to consume. Software developers are not trying to model a system, they are trying to create one.
+
+However, software developers are still creating models. Think about this: we write code from which we derive a software product that can be used to do **something**. If the product is a derivative of the code, and the product is the end goal, what does that make our code? **A model!**
+
+That's right -- and for many readers, that's probably obvious. The code we write is itself a model of the system it eventually produces.
