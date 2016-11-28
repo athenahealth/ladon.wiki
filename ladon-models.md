@@ -1,6 +1,6 @@
 # Ladon Modeling Overview
 
-This page discusses why and how Ladon encourages you to perform modeling.
+This page discusses why and how Ladon encourages you to model your software.
 
 ## What is modeling?
 
