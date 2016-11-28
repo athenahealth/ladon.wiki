@@ -15,7 +15,7 @@ There are multiple media for representing models:
 
 In the examples above, none of the models are actually an atom, but they all help us learn about atoms and see how they work. 
 
-However, modeling has a major weakness: *our ability to correctly understand and reason about something is directly tied to the quality of the models that we build.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+However, modeling has a major weakness: *our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
 
 It is important to be highly skilled at modeling and to review continually the quality and accuracy of our models.
 
@@ -35,7 +35,7 @@ We must come to terms with one simple fact: *the low quality of our software imp
 
 Since we construct and control every facet of our software and its use cases, we control our ability to reason about this software. We should be able to test our software and detect all of these problems. We should be able to create good documentation regarding our software and how to use it. Yet, problems clearly (and frequently) slip through our tests, when we even bother to do them -- remember, sometimes it is "too hard" to test our software! Since we are unable to reason about our software and prove that it is correct, functional, performant, and so on, the quality of our model must not be sufficient for these activities.
 
-> Our ability to understand and reason about something correctly is directly tied to the quality of the models that we build.
+> Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
 Ladon is based on the belief that we engage in a practice we're terming **lossy coding**. 
 
