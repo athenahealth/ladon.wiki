@@ -9,7 +9,7 @@ This is a guide on how to install the Ladon framework.
 This is simple to do.
 
 1. Install Ruby 2.1+
-2. Clone this repository and `cd` into your checkout directory
+2. Clone this repository and `cd` into your clone directory
 4. **Build** the Ladon gem: `gem build ladon.gemspec`
 5. **Install** the built Ladon gem: `gem install ladon-1.0.0.gem`
 
