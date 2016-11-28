@@ -41,4 +41,4 @@ Ladon is based on the belief that we engage in a practice we're terming **lossy 
 
 In short, our models rarely capture everything about our products. Many aspects of a product are made or left implicit, rather than being explicitly codified in the model. Since our product **is** our model, such implicit model components are as important as the rest of code: if any of those implicit components are broken, the product is likely broken too. The only difference is that it is much more difficult to understand and reason about those implicit aspects, and we are thus far more likely to break them or misunderstand them.
 
-One **massive** thing we tend to omit from our models happens to be the most important thing: how all of the components are connected to expose the actual product. **We do not codify architectures like we should.**
+Chief among the things we often leave implicit but shouldn't: **architectures.**
