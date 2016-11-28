@@ -21,11 +21,9 @@ It is important to be highly skilled at modeling and to review continually the q
 
 ## Modeling and Software Development
 
-Modeling and software development have a special relationship. Unlike most situations, in which we reactively model an existing system that we don't understand, software development is the process of creating a new **subject** for others to consume. Software developers are not trying to model a system, they are trying to create one.
+Think about this: we write code from which we derive a software product that can be used to do something. If the product is a derivative of the code, and the product is the end goal, what does that make our code? **A model!** For many readers, that's probably obvious. The code we write is itself a model of the system it eventually produces. 
 
-However, software developers are still creating models. Think about this: we write code from which we derive a software product that can be used to do **something**. If the product is a derivative of the code, and the product is the end goal, what does that make our code? **A model!** That's right -- and for many readers, that's probably obvious. The code we write is itself a model of the system it eventually produces.
-
-If our code is a model of the system it produces, it follows that we should be able to reason about that system via the code. This is obviously the case, right? When we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
+Software development is simply the practice of creating something *by first creating a model of how it should be understood.* If our code is a model of the system it produces, it follows that we should be able to reason about that system via the code. When we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
 
 At a fundamental level, software development **is** the practice of modeling. So *if coding is modeling, then what is the point of Ladon modeling?*
 
