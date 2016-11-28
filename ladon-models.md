@@ -45,4 +45,12 @@ Chief among the things we often leave implicit but shouldn't: **architectures.**
 
 ### Architecture Modeling
 
+Tools exist to document software architecture, such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language). Such tools, though "better than nothing", have met with limited success and serious concerns about their usefulness. Don't be mad at these tools -- this is not actually their fault!
 
+Every software product has architecture; since our product is derived from our code model, it stands to reason that the model itself actually establishes that product's architecture. Whether you have codified those architectures explicitly or not, they are there! We rush to create UML models, and by the time you've completed them...they're completely invalidated by changes to your model. This becomes a never-ending cycle of cat-and-mouse between your work to improve your product and your work to document it.
+
+This will **always** happen, every time you do this. 
+
+The UML approach is a good idea, but suffers in practice from one simple truth: it is not integrated with the code it documents, and is therefore not part of the model. The model is **the authoritative source of knowledge regarding your product.** It is the ground truth; *every* part of it is a **fact** of the product, an aspect that cannot be invalidated since it is a part of the system generating the product. It is **always** true, and can always be trusted to be accurate to the product it generates.
+
+This is in contrast 
