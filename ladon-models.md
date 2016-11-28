@@ -53,4 +53,4 @@ Every software product has architecture; since any product is derived from its c
 
 The UML approach is a good idea, but suffers in practice because it is not integrated with the model it documents, and is therefore subject to all forms of "out-of-sync" failures. The simple truth is this: *unless it is part of the model or derived directly from the model, it is nothing more than loosely related conjecture about the model.* This holds true for tests, documentation, and all other forms of understanding and reasoning about the product and its code.
 
-Just like we can unit test in the language of the model, we need to be able to end-to-end test in the language of the model.
+Just as we unit test in the language of the model, we need to construct end-to-end tests in the language of the model. Just as we derive the product from the model, we need to derive the documentation from it as well. And, as it turns out, we need to explicitly codify our architectures in order to do so in a sustainable, maintainable, correct manner.
