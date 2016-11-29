@@ -25,13 +25,11 @@ You may be wondering, "If we're already have such wonderful models, what is Lado
 
 ### "Lossy Coding"
 
-If our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are truly unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
-
-We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.* As we said earlier:
+Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are truly unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
-Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. 
+We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.* Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. 
 
 Many aspects of a product are made or left implicit, rather than being explicitly codified in the model. Since our product is derived from our model, such implicit model components are as important as the rest of code: if any of those implicit components are broken, the product is likely broken too. The difference between implicit and explicit features is that it is much more difficult to understand and reason about those implicit aspects, and we are thus far more likely to break them or misunderstand them. We're even more likely to forget that they exist at all!
 
