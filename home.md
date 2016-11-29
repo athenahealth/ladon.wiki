@@ -4,9 +4,9 @@
 
 ## Table of Contents
 
-1. [Understanding Ladon](understanding-ladon) - Describes the Ladon philosophy; read here for the what, why, and how.
-2. [Installing Ladon](installing-ladon) - Describes how to install the Ladon framework on a machine.
-3. [Writing Ladon](writing-ladon) - Describes how to consume Ladon to write models and automations.
+1. [Understanding Ladon](understanding-ladon) - Describes the Ladon philosophy and the mission behind Ladon.
+2. [Installing Ladon](installing-ladon) - Describes how to install the Ladon framework.
+3. [Writing Ladon](writing-ladon) - Describes how to write Ladon models and automations.
 4. [Running Ladon](running-ladon) - Describes how to run Ladon automations to exercise your software.
 5. [Contributing to Ladon](contributing-to-ladon) - Describes the project itself from a core development perspective. Contributions welcome!
 
