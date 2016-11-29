@@ -1,3 +1,4 @@
 # Ladon Automation Overview
 
-**Note:** *this page assumes you've already read and understood the [Ladon Modeling Overview](ladon-models)*.
+**Note:** *go read the [Ladon Modeling Overview](ladon-models) if you haven't already.*
+
