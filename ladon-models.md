@@ -15,7 +15,7 @@ These models are not actually atoms, but they help us to comprehend atoms anyway
 
 There's one major modeling caveat to understand: *our ability to correctly understand and reason about a subject is determined by the quality of the models that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
 
-## Modeling and Software Development
+## Modeling & Software Development
 
 Fundamentally, software development *is* the practice of modeling: we write code that produces software. The code **is a model** of the software it produces, and coding is simply the practice of creating something *by first creating a model of how it should be understood.*
 
