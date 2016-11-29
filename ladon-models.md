@@ -13,23 +13,25 @@ There are multiple media for representing models:
 
 These models are not actually atoms, but they help us to comprehend atoms anyway.
 
-There's one major modeling caveat to understand: *our ability to correctly understand and reason about a subject is determined by the quality of the models that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+There's one major modeling caveat to understand: *our ability to correctly understand and reason about a subject is determined by the quality of the models that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model. We'll come back to this in a bit.
 
 ## Modeling & Software Development
 
 Fundamentally, software development *is* the practice of modeling: we write code that produces software. The code **is a model** of the software it produces, and coding is simply the practice of creating something *by first creating a model of how it should be understood.*
 
-Because our code is a model of the software it produces, it follows that we should be able to reason about that software via the code. This makes sense to us: when we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
+Our code models are unique in one important way: **they are inherently "correct."** This is due to the nature of the relationship between the model and its subject. In most cases the model is separate from its subject, having been created to represent some system that already exists. However, in our case, the software subject **does not exist** without the code model -- in fact, the subject is derived directly *from* our code. There is a symbiotic relationship between code and product that guarantees that every component of our model is accurate and trustworthy.
 
-If we're already modeling, then what is Ladon encouraging us to model?
+You may be wondering, "If we're already have such wonderful models, what is Ladon modeling about?"
 
 ### "Lossy Coding"
 
-Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**.  We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.*
+If our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are truly unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
 
-We create every aspect of our software, so we also control our ability to reason about that software. Yet we constantly turn out untested, undocumented, broken products, often because it is "too hard" to effective and thoroughly test them. If we are truly unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
+We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.* As we said earlier:
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
+
+Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. 
 
 Many aspects of a product are made or left implicit, rather than being explicitly codified in the model. Since our product is derived from our model, such implicit model components are as important as the rest of code: if any of those implicit components are broken, the product is likely broken too. The difference between implicit and explicit features is that it is much more difficult to understand and reason about those implicit aspects, and we are thus far more likely to break them or misunderstand them. We're even more likely to forget that they exist at all!
 
