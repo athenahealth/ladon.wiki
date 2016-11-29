@@ -1,29 +1,27 @@
 # Ladon Modeling Overview
 
-This page discusses why and how Ladon encourages you to model your software.
+This page discusses why and how Ladon encourages you to better model your software.
 
 ## What is modeling?
 
-How do we come to comprehend and work with things that we didn't create and don't understand?
-
-We constantly utilize and hone our **modeling skills**, whether we are conscious of it or not! We build a model of something (let's call it the **subject**). Each model enables us to reason about its subject, so that we may better understand the subject's design and behavior. 
+We build models of a subject to help us think about that subject. Each model enables us to reason about its subject, so that we may better understand the subject's design and behavior. 
 
 There are multiple media for representing models:
 * Mental (e.g., the "electron cloud" model of the atom)
 * Electronic (e.g., a web-based atom simulator)
 * Physical (e.g., a scaled physical model of an atom)
 
-In the examples above, none of the models are a real atom, but they help us to comprehend atoms anyway.
+These models are not actually atoms, but they help us to comprehend atoms anyway.
 
-There's one major drawback to modeling: *our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model. It is critical to be highly skilled at modeling and to review continually the quality and accuracy of our models.
+There's one major modeling caveat to understand: *our ability to correctly understand and reason about a subject is determined by the quality of the models that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
 
 ## Modeling and Software Development
 
-We write code from which we derive a usable software product. If the product is a derivative of the code, and the product is the end goal, what does that make our code? **A model!** For many readers, that's probably obvious. The code we write is itself a model of the software system it eventually produces. 
+Fundamentally, software development *is* the practice of modeling: we write code that produces software. The code **is a model** of the software it produces, and coding is simply the practice of creating something *by first creating a model of how it should be understood.*
 
-Software development is simply the practice of creating something *by first creating a model of how it should be understood.* Because our code is a model of the software it produces, it follows that we should be able to reason about that software via the code. So far, this makes sense: when we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
+Because our code is a model of the software it produces, it follows that we should be able to reason about that software via the code. This makes sense to us: when we want to improve a software product, we determine where and how to modify our code model, and make changes that cause updates to the derived system.
 
-At a fundamental level, software development **is** the practice of modeling. If we're already modeling, then what is Ladon encouraging us to model?
+If we're already modeling, then what is Ladon encouraging us to model?
 
 ### "Lossy Coding"
 
