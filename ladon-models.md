@@ -43,7 +43,7 @@ Chief among the things we often leave implicit but shouldn't: **architectures.**
 
 ### Architecture Modeling
 
-Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architecture. Though they're "better than nothing", they have met with limited success and serious concerns about their usefulness. Don't be mad at these tools -- this is not actually their fault! We rush to create UML models, and by the time you've completed them...they're completely invalidated by changes to the model. This becomes a never-ending cycle of cat-and-mouse between work to improve a product and work to document it. 
+Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architecture. Though better than nothing, they have met with limited success and serious concerns about their usefulness. Don't be mad at these tools -- this is not actually their fault! We rush to create UML models, and by the time you've completed them...they're completely invalidated by changes to the model. This becomes a never-ending cycle of cat-and-mouse between work to improve a product and work to document it. 
 
 This will **always** happen, every time we try this. 
 
