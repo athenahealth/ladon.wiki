@@ -25,13 +25,20 @@ You may be wondering, "If we're already have such wonderful models, what is Lado
 
 ### "Lossy Coding"
 
-Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are truly unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
+Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
-We must come to terms with one simple fact: *the low quality of our software implies a symmetrically low quality of our code.* Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. 
+In other words, *the low quality of our software implies a symmetrically low quality of our code.* Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. Every aspect of a software product is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. In many cases, we take the lazy route, leaving certain aspects of the product implicit based on other code we've already written. 
 
-Many aspects of a product are made or left implicit, rather than being explicitly codified in the model. Since our product is derived from our model, such implicit model components are as important as the rest of code: if any of those implicit components are broken, the product is likely broken too. The difference between implicit and explicit features is that it is much more difficult to understand and reason about those implicit aspects, and we are thus far more likely to break them or misunderstand them. We're even more likely to forget that they exist at all!
+The simplest example is the **feature set** of the software: you can write software that allows the user to do something without ever explicitly codifying that the software *can perform* that feature.
+
+The problem with this approach is that we've surrendered knowledge and control to the model itself. In this paradigm, any change to the model can mean a change to one of those implicit components; because we never explicitly codified those implicit features, we can never be sure when we have changed them. This is problematic in those cases where you **don't** want to change them; ever made a code modification that "broke" a feature? Case in point.
+
+For example, every software product has features it exposes to its users -- but we rarely describe those features in our model. Instead, we just "know" the features exist because we've written code that makes the software expose those features.
+
+
+Since our product is derived from our model, such implicit model components are as important as the rest of code. If any implicit components are broken, the product is likely broken too. These implicit components are problematic, because they are more difficult to understand and reason about, and we are thus far more likely to break them or misunderstand them. We're even more likely to forget that they exist at all!
 
 Perhaps the most common and problematic implicit feature of our models: **architectures.** 
 
