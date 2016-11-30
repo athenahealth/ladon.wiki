@@ -49,15 +49,19 @@ In short, this is the whole point: "lossy coding" is not only a lazy practice, b
 
 Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Since we rarely codify architectures, Ladon is an attempt at creating a language for doing so. 
 
-### Actionable
+### Graphical Representations
+
+From a modeling perspective, every software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
+
+#### Object Oriented
+
+Since Ladon is implemented in Ruby, Ladon's graph implementation takes advantage of the language's OOP design. Ladon Graphs use `Class` instances as the 
+
+#### Actionable
 
 **Utility** is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! By implementing architectures as part of the software's code, we can integrate the units of code with the architectures that they implement. This solves the maintainability and correctness limitations that non-integrated architecture descriptions suffer from, but it also gives us one more superpower: *we can execute these models.** We create not only a language describing our architectures, but also a structured means by which we can perform actions based on that language.
 
-### Graphical
-
-From a modeling perspective, all software systems are graphs -- for something to be a system, it has to be a construct of interconnected *things*. Look no further than UML for proof, which is in fact a language for describing architectures that relies heavily on graphical representations!
-
-#### Finite State Machine Models
+In our case
 
 Consider one type of architecture you might represent graphically: the **feature architecture.** When we think about the features of software, they form *workflows*: perform some action, after which you will be able to take another action, and so on. This description maps well not just to a 
 
