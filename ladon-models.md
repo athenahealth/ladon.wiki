@@ -25,26 +25,17 @@ You may be wondering, "If we're already have such wonderful models, what is Lado
 
 ### "Lossy Coding"
 
-Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why is that? If we are unable to reason about our software and prove that it is correct, functional, and performant, then the quality of our model must not be sufficient for such testing and reasoning.
+Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why? Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**.
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
-In other words, *the low quality of our software implies a symmetrically low quality of our code.* Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**. Every aspect of a software product is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. In many cases, we take the lazy route, leaving certain aspects of the product implicit based on other code we've already written. 
+*The low quality of our software implies a symmetrically low quality of our code.* Every aspect of a piece of software is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. We often take the lazy route, leaving various aspects of the product implicit based on other code we've already written. The problem with this approach is that we surrender knowledge and control to the model itself: any change to the model can mean a change to one of those implicit components, even if that's not what we intended!
 
-The simplest example is the **feature set** of the software: you can write software that allows the user to do something without ever explicitly codifying that the software *can perform* that feature.
-
-The problem with this approach is that we've surrendered knowledge and control to the model itself. In this paradigm, any change to the model can mean a change to one of those implicit components; because we never explicitly codified those implicit features, we can never be sure when we have changed them. This is problematic in those cases where you **don't** want to change them; ever made a code modification that "broke" a feature? Case in point.
-
-For example, every software product has features it exposes to its users -- but we rarely describe those features in our model. Instead, we just "know" the features exist because we've written code that makes the software expose those features.
-
-
-Since our product is derived from our model, such implicit model components are as important as the rest of code. If any implicit components are broken, the product is likely broken too. These implicit components are problematic, because they are more difficult to understand and reason about, and we are thus far more likely to break them or misunderstand them. We're even more likely to forget that they exist at all!
-
-Perhaps the most common and problematic implicit feature of our models: **architectures.** 
+This is why we have difficulty reasoning about and maintaining software over time: it's too hard to think and reason about our code. So where should we start looking to fix this?
 
 ### Architecture Modeling
 
-All software has architecture. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, they have met with limited success and serious concerns about their usefulness. By the time we complete a UML model...it is invalidated by changes to the code model. This becomes a never-ending cycle of cat-and-mouse between work to improve a product and work to document it. 
+All software has architecture. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete a UML model...it is invalidated by changes to the code model. This becomes a never-ending cycle of cat-and-mouse between work to improve a product and work to document it. 
 
 With this approach, we will **always** end up in this situation.
 
@@ -54,8 +45,6 @@ This is in contrast to all things living outside of the model, such as UML-style
 
 This is the reason for difficulty in creating quality documentation and end-to-end style tests: user-facing documentation and workflow testing are essentially architecture-level challenges. We have great tooling for writing unit tests, and documenting units, so why don't we have similar quality tools for documenting and testing the overall product? 
 
-Simply put, it's because our code model is incomplete. Our product architectures are left implicit, so we are unable to document those architectures similar to how we document individual functions and units. We don't have a "language" of our architecture, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units.
-
-Tests and documentation should be treated as part of the product's ecosystem. This means we **cannot** create them independent from the model and expect them to be correct or sustainable with regards to the model -- it's just not realistic. 
+Simply put, it's because our code model is incomplete. Our product architectures are left implicit, so we are unable to document those architectures similar to how we document individual functions and units. We don't have a "language" of our architecture, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units. How can you expect to write an end-to-end test, if you don't have an end-to-end model?
 
 This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
