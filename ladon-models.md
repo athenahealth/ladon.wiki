@@ -47,4 +47,16 @@ In short, this is the whole point: "lossy coding" is not only a lazy practice, b
 
 ## Ladon Modeling
 
-Ladon takes the stance that the highest-level architecture of a piece of software is its **feature architecture**: every piece of software is a system exposing a limited set of features that are available under certain conditions. Other architectures exist below this level, but they exist to create the features, which are the fundamental reason for the existence of the software. It is Ladon's belief that the **feature architecture** is the most important thing missing from our models, and it is 
+Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Since we rarely codify architectures, Ladon is an attempt at creating a language for doing so. 
+
+### Actionable Models
+
+**Utility** is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! By implementing architectures as part of the software's code, we can integrate the units of code with the architectures that they implement. This solves the maintainability and correctness limitations that non-integrated architecture descriptions suffer from, but it also gives us one more superpower: *we can execute these models.** We create not only a language describing our architectures, but also a structured means by which we can perform actions based on that language.
+
+### Ladon: Graph Models
+
+From a modeling perspective, all software systems are graphs -- for something to **be** a system, it has to be a construct of interconnected *things*. Look no further than UML for proof, which is in fact a language for describing architectures that relies heavily on graphical representations! 
+
+### Ladon: Finite State Machine Models
+
+Though software can generally be represented as a graph, sometimes we can be more specific. Consider one type of architecture you might represent graphically: the **feature architecture.** When we think about the features of 
