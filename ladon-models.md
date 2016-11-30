@@ -73,4 +73,10 @@ This feature of Ladon models is what sets Ladon apart from UML and other system 
 
 #### Object Oriented
 
-Since Ladon is implemented in the Ruby programming language, it takes advantage of Ruby's OOP design to structure the graphs it allows you to build. The 
+Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented design: states and transitions are described as **classes**. This approach gives Ladon users great flexibility in designing models and classifying various aspects of the feature architecture. For example, you can imagine there exist many varieties of both states (waiting, processing, locked, etc) and transitions (internal, weighted, two-way, etc).
+
+ Only when a graph model is being **executed** is it a finite state machine, and so only in these circumstances is there an actual **instance** of a state. 
+
+---------------------------------------
+
+**Next:** [Ladon Automation Overview](ladon-automations) 
