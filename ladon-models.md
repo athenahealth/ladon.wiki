@@ -45,18 +45,19 @@ This applies to documentation and testing, as well. If we don't codify our featu
 
 In short, this is the whole point: "lossy coding" is not only a lazy practice, but also a detrimental one. This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
 
-## Ladon Modeling
+## What are Ladon Models?
 
 Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Since we rarely codify architectures, Ladon is an attempt at creating a language for doing so. 
 
-### Actionable Models
+### Actionable
 
 **Utility** is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! By implementing architectures as part of the software's code, we can integrate the units of code with the architectures that they implement. This solves the maintainability and correctness limitations that non-integrated architecture descriptions suffer from, but it also gives us one more superpower: *we can execute these models.** We create not only a language describing our architectures, but also a structured means by which we can perform actions based on that language.
 
-### Ladon: Graph Models
+### Graphical
 
-From a modeling perspective, all software systems are graphs -- for something to **be** a system, it has to be a construct of interconnected *things*. Look no further than UML for proof, which is in fact a language for describing architectures that relies heavily on graphical representations! 
+From a modeling perspective, all software systems are graphs -- for something to be a system, it has to be a construct of interconnected *things*. Look no further than UML for proof, which is in fact a language for describing architectures that relies heavily on graphical representations!
 
-### Ladon: Finite State Machine Models
+#### Finite State Machine Models
 
-Though software can generally be represented as a graph, sometimes we can be more specific. Consider one type of architecture you might represent graphically: the **feature architecture.** When we think about the features of 
+Consider one type of architecture you might represent graphically: the **feature architecture.** When we think about the features of software, they form *workflows*: perform some action, after which you will be able to take another action, and so on. This description maps well not just to a 
+
