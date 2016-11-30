@@ -35,16 +35,12 @@ This is why we have difficulty reasoning about and maintaining software over tim
 
 ### Architecture Modeling
 
-All software has architecture. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete a UML model...it is invalidated by changes to the code model. This becomes a never-ending cycle of cat-and-mouse between work to improve a product and work to document it. 
+One thing we tend to leave implicit: architecture. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete a UML model, it is invalidated by changes to the code.
 
-With this approach, we will **always** end up in this situation.
+With this approach, we will **always** end up in this situation. **Every piece of code is the authoritative source of knowledge regarding the software it produces.** The code is the ground truth; *every* part of it is a *fact* of the product, a fundamental aspect that cannot be invalidated. It is **always** true, and can always be trusted to be accurate to the product it generates. If the code changes, the product changes to match it.
 
-Because the software product is derived from code, **the code model is the authoritative source of knowledge regarding the software it produces.** It is the ground truth; *every* part of it is a *fact* of the product, a fundamental aspect that cannot be invalidated. It is **always** true, and can always be trusted to be accurate to the product it generates. If it changes, the product changes to match it.
+This is in contrast to all things living outside of the code model, such as this UML-style architecture documentation. Such solutions suffer in practice because they are not integrated with the model it documents, and is therefore subject to every form of "out-of-sync" failure imaginable. Anything we create that knows something about our product without deriving that knowledge from the model reduces to mere conjecture.
 
-This is in contrast to all things living outside of the model, such as UML-style architecture documentation. UML suffers in practice because it is not integrated with the model it documents, and is therefore subject to every form of "out-of-sync" failure we can imagine. *Anything we create that knows something about our product without being an integral part of the model, reduces to mere conjecture.* 
+This applies to documentation and testing, as well. If we don't codify our feature set architecture, we don't have a "language" to describe those features, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units. How can we expect to write an end-to-end test, if we don't have an end-to-end model?
 
-This is the reason for difficulty in creating quality documentation and end-to-end style tests: user-facing documentation and workflow testing are essentially architecture-level challenges. We have great tooling for writing unit tests, and documenting units, so why don't we have similar quality tools for documenting and testing the overall product? 
-
-Simply put, it's because our code model is incomplete. Our product architectures are left implicit, so we are unable to document those architectures similar to how we document individual functions and units. We don't have a "language" of our architecture, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units. How can you expect to write an end-to-end test, if you don't have an end-to-end model?
-
-This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
+In short, this is the whole point: "lossy coding" is not only a lazy practice, but also a detrimental one. This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
