@@ -35,7 +35,7 @@ This is why we have difficulty reasoning about and maintaining software over tim
 
 ### Architecture Modeling
 
-One thing we tend to leave implicit: architecture. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete a UML model, it is invalidated by changes to the code.
+One thing we tend to leave implicit but shouldn't is **architecture**. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because we so rarely codify them. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete our UML model, it is invalidated by changes to the code.
 
 With this approach, we will **always** end up in this situation. **Every piece of code is the authoritative source of knowledge regarding the software it produces.** The code is the ground truth; *every* part of it is a *fact* of the product, a fundamental aspect that cannot be invalidated. It is **always** true, and can always be trusted to be accurate to the product it generates. If the code changes, the product changes to match it.
 
@@ -47,15 +47,25 @@ In short, this is the whole point: "lossy coding" is not only a lazy practice, b
 
 ## What are Ladon Models?
 
-Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Since we rarely codify architectures, Ladon is an attempt at creating a language for doing so. 
+Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Ladon's opinion is that the "top level" of a software's architecture is the description of the features is exposes and the conditions under which they are available. Since we rarely codify this architecture, Ladon is an attempt at creating a paradigm for doing so.
+
+This "top level" of software is the description of its purpose. As a user might ask, "What does it do and when can it do it?"
 
 ### Graphical Representations
 
-From a modeling perspective, every software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
+If this type of architecture is truly the "top level" description of the software system, then it should appear similar in design to how we talk and reason about the system. Every software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
+
+Since software is fundamentally a graph, Ladon provides tools for modeling this type of architecture as a graph.
+
+#### Finite State Machines
+
+In Ladon's graphs, the **nodes** represent the states the software can be in and the **edges** represent the ways the system can transition between those states. In each state, the software exposes a certain set of features to whomever or whatever is consuming the software; when the consumer leverages a feature, the software may either remain in its current state, or transition into a new state.
+
+This description matches that of a **finite state machine** perfectly -- and in fact, from the perspective of the consumer, the software **is a finite state machine.** [UML appears to have come to this conclusion as well!](https://en.wikipedia.org/wiki/UML_state_machine)
 
 #### Object Oriented
 
-Since Ladon is implemented in Ruby, Ladon's graph implementation takes advantage of the language's OOP design. Ladon Graphs use `Class` instances as the 
+Since Ladon is implemented in Ruby, Ladon's graph implementation takes advantage of the language's OOP design. Ladon graphs use `Class` instances as the "nodes"
 
 #### Actionable
 
