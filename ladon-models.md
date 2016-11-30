@@ -47,31 +47,30 @@ In short, this is the whole point: "lossy coding" is not only a lazy practice, b
 
 ## What are Ladon Models?
 
-Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Ladon's opinion is that the "top level" of a software's architecture is the description of the features is exposes and the conditions under which they are available. Since we rarely codify this architecture, Ladon is an attempt at creating a paradigm for doing so.
+Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Ladon's opinion is that the "top level" of a software's architecture is the description of the features it exposes and the conditions under which those features are available. 
 
-This "top level" of software is the description of its purpose. As a user might ask, "What does it do and when can it do it?"
+In other words, Ladon models are a means to capture the essence of the software. Let's call this a **feature architecture**, for lack of awareness of a better term. 
+
+As a user might ask, "What does it do and when can it do it?"
 
 ### Graphical Representations
 
-If this type of architecture is truly the "top level" description of the software system, then it should appear similar in design to how we talk and reason about the system. Every software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
+If this **feature architecture** is truly the "top level" description of the software system, then it should appear similar in structure to the system itself. All software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
 
-Since software is fundamentally a graph, Ladon provides tools for modeling this type of architecture as a graph.
+It appears that the **feature architecture** maps nicely into a graphical format: the **nodes** describe the states the software can be in and the **edges** describe the ways the system can transition between those states.
 
 #### Finite State Machines
 
-In Ladon's graphs, the **nodes** represent the states the software can be in and the **edges** represent the ways the system can transition between those states. In each state, the software exposes a certain set of features to whomever or whatever is consuming the software; when the consumer leverages a feature, the software may either remain in its current state, or transition into a new state.
+When software is in a given state, it exposes a certain set of features to whomever or whatever is consuming the software. Further, when the consumer leverages one of the available features, the software may either remain in its current state, or transition into a new state.
 
-This description matches that of a **finite state machine** perfectly -- and in fact, from the perspective of the consumer, the software **is a finite state machine.** [UML appears to have come to this conclusion as well!](https://en.wikipedia.org/wiki/UML_state_machine)
+Graphs, states, transitions...this should sound familiar: these terms fit the **finite state machine** concept perfectly! In fact, from the perspective of the consumer, the software **is a finite state machine.** [UML appears to have come to this conclusion as well!](https://en.wikipedia.org/wiki/UML_state_machine)
+
+When a Ladon model is "at rest", it is a plain old graph: the model as it exists in code is no more than a graphical representation of the software it models. But we can execute code, so it stands to reason that we should be able to execute these models! In fact, Ladon provides the ability to harness a Ladon model and execute through it. When using this feature, the graph effectively becomes a finite state machine!
+
+This feature of Ladon models is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! Ladon models establish not only a language for describing **feature architecture**, but also a structured means by which we can encode actions against that language.
+
+**Note:** *because the distinction between graph and finite state machine is so blurred, Ladon uses the terms node/state and edge/transition are used interchangeably. Sorry about that.*
 
 #### Object Oriented
 
-Since Ladon is implemented in Ruby, Ladon's graph implementation takes advantage of the language's OOP design. Ladon graphs use `Class` instances as the "nodes"
-
-#### Actionable
-
-**Utility** is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! By implementing architectures as part of the software's code, we can integrate the units of code with the architectures that they implement. This solves the maintainability and correctness limitations that non-integrated architecture descriptions suffer from, but it also gives us one more superpower: *we can execute these models.** We create not only a language describing our architectures, but also a structured means by which we can perform actions based on that language.
-
-In our case
-
-Consider one type of architecture you might represent graphically: the **feature architecture.** When we think about the features of software, they form *workflows*: perform some action, after which you will be able to take another action, and so on. This description maps well not just to a 
-
+Since Ladon is implemented in the Ruby programming language, it takes advantage of Ruby's OOP design to structure the graphs it allows you to build. The 
