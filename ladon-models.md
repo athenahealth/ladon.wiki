@@ -44,3 +44,7 @@ This is in contrast to all things living outside of the code model, such as this
 This applies to documentation and testing, as well. If we don't codify our feature set architecture, we don't have a "language" to describe those features, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units. How can we expect to write an end-to-end test, if we don't have an end-to-end model?
 
 In short, this is the whole point: "lossy coding" is not only a lazy practice, but also a detrimental one. This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
+
+## Ladon Modeling
+
+Ladon takes the stance that the highest-level architecture of a piece of software is its **feature architecture**: every piece of software is a system exposing a limited set of features that are available under certain conditions. Other architectures exist below this level, but they exist to create the features, which are the fundamental reason for the existence of the software. It is Ladon's belief that the **feature architecture** is the most important thing missing from our models, and it is 
