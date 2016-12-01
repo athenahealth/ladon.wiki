@@ -10,7 +10,15 @@ Automation is the process of reducing the need for manual involvement in perform
 
 This begs the question: **what does it mean to be an automation?**
 
-From a software perspective, an automation is simply a description of how to work with the software itself. In some cases, this involves *working with the software*; in others, it entails *working with its code.* In every case, this is the definition of the automation's purpose: *"What are we trying to accomplish?"* But there's more to automation than what it is trying to do with the software! When automating, we also have to consider *how to initiate an automation* and *how to observe an automation.* We don't automate for the sake of automating; rather, we automate to realize some purpose. 
+We don't automate for the sake of automating; rather, we automate to realize some purpose. From a software perspective, an automation is simply a description of how to work with the software itself. In some cases, this involves *working with the software*; in others, it entails *working with its code.* In every case, this is the definition of the automation's purpose: *"What are we trying to accomplish?"* But there's more to automation than what it is trying to do with the software! When automating, we also have to consider **how to initiate an automation** and **how to observe an automation*.* 
+
+This is ultimately Ladon's opinion on automation: there are classes of automation, and every automation entails both *working with a subject* (typically a software product or its code) and *observing the consequences of the automation.*
+
+## Ladon Automations
+
+The Ladon framework creates an approach to building automations that mirrors that fundamental structure. 
+
+- **test**: thing
 
 ---------------------------------------
 
