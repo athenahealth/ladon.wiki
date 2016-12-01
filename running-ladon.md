@@ -60,3 +60,7 @@ The `-b` and `-p` options are similar; if specified, they each require a comma-s
   * Want to go interactive directly in your automation or model? Use a `binding.pry` statement and `ladon-run` will automatically enter interactive mode
   * Install the [pry-byebug gem](https://github.com/deivid-rodriguez/pry-byebug) to get `byebug`-style debugging features automatically in your interactive sessions!
   * Install the [pry-stack_explorer gem](https://github.com/pry/pry-stack_explorer) to get nifty call stack exploration tools automatically in your interactive sessions!
+
+---------------------------------------
+
+**Next:** [Contributing to Ladon](contributing-to-ladon) 
