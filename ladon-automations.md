@@ -16,6 +16,10 @@ This is ultimately Ladon's opinion on automation: there are classes of automatio
 
 ## Ladon Automations
 
+We have two problems to solve: 
+1. How to structure behavioral automation
+2. How to structure behavioral analysis
+
 The Ladon framework creates an approach to building automations that mirrors that fundamental structure:
 
 - **Object Oriented**: Since automations fit well into classes, Ladon defines `Automation` as a Class
@@ -27,6 +31,9 @@ The Ladon framework creates an approach to building automations that mirrors tha
 - **Continuous Results**: Every `Automation` has a result, at all times -- has it failed in some way, has it accumulated any data during operation? Ladon `Automation` instances can always answer this question with an object representing the current result set.
   - The **result** includes all of the timer, message log, and data log entries
 
+### Phases
+
+Through the above design, we have a paradigm for creating `Automation`s and handling the empirical observation requirements they involve. This leaves us with the responsibility of designing the behavior we want to automate.
 
 ---------------------------------------
 
