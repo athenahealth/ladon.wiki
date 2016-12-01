@@ -21,10 +21,11 @@ The Ladon framework creates an approach to building automations that mirrors tha
 - **Object Oriented**: Since automations fit well into classes, Ladon defines `Automation` as a Class
 - **Explicit Configuration**: Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with.
 - **Observable**: We automate to accomplish something, and to know if we've accomplished that something, we must define what that thing and observe it happening. Every Ladon `Automation` instance has a:
-  - **Logger**: to record and classify messages capturing knowledge about what happened during execution
+  - **Message Logger**: to record and classify text messages capturing knowledge about what happened during execution
   - **Timer**: to record the time that elapses while carrying out any activity within the automation
-  - ****:
+  - **Data Log**: to record data and data structures that may be relevant for review
 - **Continuous Results**: Every `Automation` has a result, at all times -- has it failed in some way, has it accumulated any data during operation? Ladon `Automation` instances can always answer this question with an object representing the current result set.
+  - The **result** includes all of the timer, message log, and data log entries
 
 
 ---------------------------------------
