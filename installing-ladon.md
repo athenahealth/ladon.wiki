@@ -23,3 +23,7 @@ This is simple to do.
 4. Type `Ladon::Version::STRING` and confirm that a valid-looking semantic version number is returned and printed to your terminal.
 
 If step 4 works, you're ready to go!
+
+---------------------------------------
+
+**Next:** [Writing Ladon](writing-ladon) 
