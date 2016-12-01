@@ -59,7 +59,7 @@ Where unit tests are implementation-level tests, end-to-end tests are **architec
 
 Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations.
 
-The Ladon framework consists of two components: `Modeler` and `Automator`, and their names **are** semantically accurate:
+The Ladon framework consists of two components:
 * `Modeler` establishes an approach to codifying architecture in the form of **graph models**
 * `Automator` establishes an approach to scripting automated interaction with software via architecture models created using `Modeler`
 
