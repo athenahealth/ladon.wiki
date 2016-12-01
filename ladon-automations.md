@@ -10,9 +10,7 @@ Automation is the process of reducing the need for manual involvement in perform
 
 This begs the question: **what does it mean to be an automation?**
 
-From a software system perspective, an automation is simply a model of how to work with the software itself. In some cases, this involves *working with the software*; in others, it entails *working with the code* (see also: testing and deployment.) In every case, this is the definition of the automation's purpose: "what are we trying to accomplish?"
-
-But that's not all -- there's more to automation than merely what it is trying to do! When automating, we also have to consider *how to initiate an automation* and *how to observe an automation.* We don't automate for the sake of automating; rather, we automate to realize some purpose. To borrow a thought experiment: "If a tree falls in a forest and no one is around to hear it, does it make a sound?" 
+From a software perspective, an automation is simply a description of how to work with the software itself. In some cases, this involves *working with the software*; in others, it entails *working with its code.* In every case, this is the definition of the automation's purpose: *"What are we trying to accomplish?"* But there's more to automation than what it is trying to do with the software! When automating, we also have to consider *how to initiate an automation* and *how to observe an automation.* We don't automate for the sake of automating; rather, we automate to realize some purpose. 
 
 ---------------------------------------
 
