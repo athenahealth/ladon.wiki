@@ -16,9 +16,13 @@ This is ultimately Ladon's opinion on automation: there are classes of automatio
 
 ## Ladon Automations
 
-The Ladon framework creates an approach to building automations that mirrors that fundamental structure. 
+The Ladon framework creates an approach to building automations that mirrors that fundamental structure:
 
-- **test**: thing
+- **Object Oriented**: Since automations fit well into classes, Ladon defines `Automation` as a Class
+- **Explicit Configuration**: Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with.
+- **Observable**: We automate to accomplish something, and to know if we've accomplished that something, we must define what that thing and observe it happening. Every Ladon `Automation`
+- **Continuous Results**: Every `Automation` has a result, at all times -- has it failed in some way, has it accumulated any data during operation? Ladon `Automation` instances can always answer this question with an object representing the current result set.
+
 
 ---------------------------------------
 
