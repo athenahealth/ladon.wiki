@@ -64,3 +64,7 @@ The Ladon framework consists of two components: `Modeler` and `Automator`, and t
 * `Automator` establishes an approach to scripting automated interaction with software via architecture models created using `Modeler`
 
 The codification of our architecture(s) will give us a "native language" to use when talking and reasoning about these complicated software systems we design. The automations we script through these architectures will be stronger and more reliable for it. The end goal is better software, through explicit architecture design that enables us to truly "know" our products.
+
+---------------------------------------
+
+**Next:** [Ladon Modeling Overview](ladon-models) 
