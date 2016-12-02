@@ -6,11 +6,11 @@ This page discusses the Ladon approach to automation.
 
 ## What is automation?
 
-Automation is the process of reducing the need for manual involvement in performing an activity. In other words, it is the process of operating something automatically, without requiring human intervention. In context of software, automation is the process of teaching a computer how to do something without a user controlling it. By this description, there exist many classes of automation upon which we rely software development, such as automated testing and automated deployment. Though these classes of automation all vary in some way, they are all still forms of automation. 
+Automation is the process of reducing the need for manual involvement in performing an activity. In other words, it is the process of operating something automatically, without requiring human intervention. In context of software, automation is the process of teaching a computer how to do something without a user controlling it. There are many classes of automation upon which we rely in software development, such as automated testing and automated deployment. 
 
-This begs the question: **what does it mean to be an automation?**
+**What does it mean to be an automation?**
 
-We don't automate for the sake of automating; rather, we automate to realize some purpose. From a software perspective, an automation is simply a description of how to work with the software itself. In some cases, this involves *working with the software*; in others, it entails *working with its code.* In every case, this is the definition of the automation's purpose: *"What are we trying to accomplish?"* But there's more to automation than what it is trying to do with the software! When automating, we also have to consider **how to initiate an automation** and **how to observe an automation*.* 
+We don't automate for the sake of automating; rather, we automate to realize some purpose. In our context, an automation is simply a process by which a computer can manipulate software. In some cases, this involves *working with the software product*, while in others it entails *working with its code.* In every case, this is the definition of the automation's purpose: *"What are we trying to accomplish?"* The process involves planning how to prepare to perform the automation and how to observe the automation.
 
 This is ultimately Ladon's opinion on automation: there are classes of automation, and every automation entails both *working with a subject* (typically a software product or its code) and *observing the consequences of the automation.*
 
