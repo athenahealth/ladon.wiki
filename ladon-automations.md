@@ -28,6 +28,7 @@ The Ladon framework creates an approach to building automations that mirrors tha
   - **Message Logger**: to record and classify text messages capturing knowledge about what happened during execution
   - **Timer**: to record the time that elapses while carrying out any activity within the automation
   - **Data Log**: to record data and data structures that may be relevant for review
+  - **Assertions API**: to codify the expected behaviors of the automation, and to determine whether or not those behaviors are correct via observation
 - **Continuous Results**: Every `Automation` has a result, at all times -- has it failed in some way, has it accumulated any data during operation? Ladon `Automation` instances can always answer this question with an object representing the current result set.
   - The **result** includes all of the timer, message log, and data log entries
 
@@ -35,9 +36,21 @@ The Ladon framework creates an approach to building automations that mirrors tha
 
 Through the above design, we have a paradigm for creating `Automation`s and handling the empirical observation requirements they involve. This leaves us with the responsibility of capturing the behavior we want to automate.
 
-Ladon believes that all automation consists of discrete **phases** of operation, each phase having a goal it is trying to accomplish. For this reason, Ladon `Automation`s detail their phase plan and implement those phases. When an automation is executed, these phases are triggered in the order explicitly defined within the Automation. This affords us the ability to specify a concrete automation plan that is easy to reason about and follow.
+Ladon believes that every automation consists of discrete **phases** of operation, each phase having a purpose it is trying to fulfill. For this reason, Ladon `Automation`s codify their phase plan and implement those phases. When an automation is executed, these phases are triggered in the order explicitly defined within the Automation. This affords us the ability to specify a concrete automation plan that is easy to reason about and follow.
 
-### Two
+Once you've defined the phases of your `Automation`, you must implement those phases. In general, you can do anything you want in these phases -- the entirety of the Ruby programming language (as well as any Ruby gems you've installed) are available to you.
+
+### Model-based Automation
+
+While you *can* do anything you want when implementing the phases of your `Automation`, that doesn't mean you should do so haphazardly. When automating software, people regularly run into issues where that automation becomes extremely unmaintainable -- [often to the point where the automation is just abandoned!](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html)
+
+This problem is why Ladon has you create models to solve that "lossy coding" problem! As we described in the *Modeling Overview*, the authoritative source of knowledge regarding a piece of software is its model. Since the model is the best way to reason about the system, and *using* the system is just a form of reasoning, Ladon encourages you to script your automations by **using** the Ladon finite state machine model of the software!
+
+Because your model exposes a language for speaking and reasoning about the software, and because that language translates into actions, these model-based automations are more maintainable! The automation no longer needs to know **how** to do something -- it only needs to know **what** it is trying to do, and the model knows how to translate that "what" into the "how". This is why we need models to solve the "lossy coding" problem -- the less the automation needs to know about the thing it is automating, the less you have to keep up-to-date as the model changes.
+
+### Noise-reductive Automation
+
+People also have problems getting valuable results out of their automations -- [often to the point where the automation is just abandoned!](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) As an automation involves more components, moving parts, and knowledge, it also has more complexity. Often, the majority of that complexity is external to what the automation "cares" about, the goal it is actually trying to accomplish.
 
 ---------------------------------------
 
