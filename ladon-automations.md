@@ -31,9 +31,13 @@ The Ladon framework creates an approach to building automations that mirrors tha
 - **Continuous Results**: Every `Automation` has a result, at all times -- has it failed in some way, has it accumulated any data during operation? Ladon `Automation` instances can always answer this question with an object representing the current result set.
   - The **result** includes all of the timer, message log, and data log entries
 
-### Phases
+### Phase-based Design
 
-Through the above design, we have a paradigm for creating `Automation`s and handling the empirical observation requirements they involve. This leaves us with the responsibility of designing the behavior we want to automate.
+Through the above design, we have a paradigm for creating `Automation`s and handling the empirical observation requirements they involve. This leaves us with the responsibility of capturing the behavior we want to automate.
+
+Ladon believes that all automation consists of discrete **phases** of operation, each phase having a goal it is trying to accomplish. For this reason, Ladon `Automation`s detail their phase plan and implement those phases. When an automation is executed, these phases are triggered in the order explicitly defined within the Automation. This affords us the ability to specify a concrete automation plan that is easy to reason about and follow.
+
+### Two
 
 ---------------------------------------
 
