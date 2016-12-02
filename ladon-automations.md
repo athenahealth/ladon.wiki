@@ -23,7 +23,7 @@ We have two problems to solve:
 The Ladon framework creates an approach to building automations that mirrors that fundamental structure:
 
 - **Object Oriented**: Since automations fit well into classes, Ladon defines `Automation` as a Class
-- **Explicit Configuration**: Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with.
+- **Explicitly Configured**: Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with.
 - **Observable**: We automate to accomplish something, and to know if we've accomplished that something, we must define what that thing and observe it happening. Every Ladon `Automation` instance has a:
   - **Message Logger**: to record and classify text messages capturing knowledge about what happened during execution
   - **Timer**: to record the time that elapses while carrying out any activity within the automation
