@@ -50,7 +50,13 @@ Because your model exposes a language for speaking and reasoning about the softw
 
 ### Noise-reductive Automation
 
-People also have problems getting valuable results out of their automations -- [often to the point where the automation is just abandoned!](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) As an automation involves more components, moving parts, and knowledge, it also has more complexity. Often, the majority of that complexity is external to what the automation "cares" about, the goal it is actually trying to accomplish.
+People also have problems getting valuable results out of their automations -- [often to the point where the automation is just abandoned!](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html) As an automation involves more components, moving parts, and knowledge, it also has more complexity. Often, the majority of that complexity is external to what the automation "cares" about: that goal it is actually trying to accomplish. 
+
+Despite not being "important" to what the automation is trying to do, it is still part of the system that serves as the medium for the automation, and thus can still interfere with or break that automation! For example, you might write an end-to-end test to verify a web app's login feature. A **real** failure would occur when valid credentials do not result in a successful login after clicking the "login" button; an example of **noise** would be the inability to view the login page because the web server is down.
+
+Being able to differentiate this "noise" from true failures is critical to deriving value from automation. Ladon provides a mechanism for this in the form of the **Assertions API** included within every Ladon `Automation`. When an automation executes asserted code, any failure in executing that code will cause Ladon to mark the automation's result as a **FAILURE.** Contrast this with any breakage in non-asserted code: Ladon will mark the automation's result as an **ERROR**. As long as you assert the success of the "truly important" aspects of the automation, you will be able to easily distinguish "flaky results" from "failures".
+
+**Note:** obviously, it is still possible that flakiness may occur WITHIN asserted code. Unfortunately, there is nothing Ladon can do about this: you control the environment the software exists within, and as such, it falls on your shoulders to create reliable automation environments.
 
 ---------------------------------------
 
