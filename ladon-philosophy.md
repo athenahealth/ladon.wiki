@@ -55,7 +55,7 @@ To put it in simpler terms, your code is the **model** from which your product i
 
 Where unit tests are implementation-level tests, end-to-end tests are **architecture-level** tests. What is the model we use to write end-to-end tests? It turns out that we implement solutions, but we rarely codify the architecture. If you don't have a model of your architecture, how can you express your tests in the language of that non-existent model? You can't, which leads to end-to-end tests that suffer from all of the issues that Google has highlighted.
 
-## The Solution
+## Our Solution
 
 Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations.
 
