@@ -2,9 +2,9 @@
 
 Ladon is designed to highlight and address weaknesses in how software vendors create, maintain, and automate software. The weaknesses Ladon targets are pervasive in our industry and disruptive to producing sustainable, quality software products. Ultimately, Ladon is an attempt to encourage us to be smarter about how we do our jobs.
 
-To attempt this, Ladon establishes a development approach involving two simple steps:
-1. Architecture Codification
-2. Architecture-driven Automation
+To this end, Ladon establishes a development approach involving two simple steps:
+1. Architecture Modeling
+2. Model-driven Automation
 
 **Read the pages laid out below for complete information on these topics.**
 
