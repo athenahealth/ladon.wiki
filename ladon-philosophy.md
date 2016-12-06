@@ -1,18 +1,14 @@
 # Ladon Philosophy
 
-If there's one thing we and our users agree upon, it is that software is **complicated**. Sadly, that is often where the agreement ends; we rarely can find common ground on fundamental facets such as *what the software does*, *how it works*, and even *whether it works.*
+Software is **complicated**. We and our users can agree upon that, but sadly, that is often where such agreement ends. We can rarely find common ground on fundamentals such as *what it does*, *how it works*, and even *whether it works.* This doesn't appear to be rooted in any lack of talent, drive, or passion, so there must be a breakdown somewhere in our processes causing our predicament. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. Yet the conflict between user and creator persists.
 
-This isn't for any lack of desire and effort on either side, so there must be a breakdown somewhere in our processes. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. Yet the conflict between user and creator persists.
-
-**The Ladon Philosophy**: how we *construct and maintain* our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
+Enter the **Ladon philosophy**: how we *construct and maintain* our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and functional deficiencies in that software.
 
 ## The Environment
 
-We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt. We hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. 
+We who create software need to accept a hard truth: our industry prioritizes revenue over result. Look no further than the aforementioned methodologies businesses frequently adopt. We hear a lot about "moving faster", reducing feedback loops, and iterating faster to get more features and new products into the hands of users. Velocity isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like or can't use?
 
-Moving faster isn't inherently evil or wrong, but agility is meaningless in the face of such mediocre results. How fast do we really want to be at generating software our users don't like or can't use? When the car starts fishtailing, the answer is not to speed up -- rather, it is critical to realize that you were *probably moving too fast in the first place.* 
-
-Businesses in our industry love to create philosophies and mission statements and catchphrases that emphasize how much love we have for our users, but no one is particularly keen on putting their money and their mouth in the same location. We need to stop treating users as guinea pigs, and **we need to move smarter.**
+Businesses in our industry love to create philosophies and mission statements and catchphrases that emphasize how much love we have for our users, but no one is particularly keen on putting their money and their mouth in the same location. We need to stop treating users as guinea pigs, and we need to move smarter.
 
 ## The Symptoms
 
