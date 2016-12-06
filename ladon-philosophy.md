@@ -22,34 +22,30 @@ These problems are cornerstones of the software consumption experience -- even i
 
 ## The Root Cause
 
-Why should a user ever discover one of the listed symptoms before the vendor? The issues above aren't unique to software: planes, trains, and automobiles can also suffer from any and all of the issues listed. The difference between those industries and our own is simple: the "kiddie gloves" are off for those industries. The software industry is still in its relative infancy and is poorly understood by regulators and users alike, whereas each of these transportation industries are a hundred years or more older, and face stricter regulation and greater user expectations.
+Why should these issues ever impact our users? We create the software, we deploy it, we maintain it, and in many cases, we charge for it. It is our responsibility to know that the software is safe, secure, performant, and so on. Despite this being the obvious "right thing to do", [even the biggest in our industry prefer to pass on this part of the job](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html).
 
 > Our inability to comprehend, understand, and control our software is the root cause of countless quality and usability breakdowns. 
 
-Consider this: to sell a car in the US, the manufacturer **MUST** design and build the vehicle and put it through crash safety tests. The tests MUST indicate a certain safety and quality level before the manufacturer can legally sell the vehicle. Contrast this with our industry: our torchbearer (Google) released a blog post call [Just Say No to More End-to-End Tests](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html). 
-
-*This post was published in April 2015, not sometime in 2004 or something.* The post argues that end-to-end testing is hard to do in a way that delivers actionable results, so we should instead focus on **unit testing**, which is faster, more manageable, and more practical. The fallacy here should be obvious to anyone: Google says we should do the software equivalent of foregoing crash tests because it is easier to make sure the wheels are in fact round.
-
-We're missing something here. The rationalization of forgoing end-to-end testing reveals the underlying problem: we don't understand our software well enough to test it legitimately. And if we don't test the software, we can't know that it works, plain and simple.
+It is our responsibility to write not only testable code, but also testable products. If we write software and we cannot reason about it and prove its quality in end-to-end contexts, then we have not written good software.
 
 ## The Problem We Must Solve
 
-Cutting to the chase: you've heard of writing testable code. What about writing testable products? As Google's post claims, end-to-end testing is hard. Why is that? We have not attempted to address this challenge; we have merely identified it and walked away from it.
+As Google's post claims, end-to-end testing is hard. However, the post does not seem interested in figuring out how to address the challenges that make this type of testing difficult. Instead, it quickly attempts to make the following argument:
 
-Why shouldn't we be able to end-to-end test our software? End-to-end tests simulate the usage of the software:
-* if you software is too flaky to test, it is probably too flaky to use. 
-* if you can't maintain end-to-end test scripts, your users probably can't maintain their understanding of the product you're throwing at them. 
-* if the tests take a long time to run, you either aren't scaling right, or you have excessively long workflows that real users are probably not going to persevere through.
+> The True Value of Tests: A failing test does not directly benefit the user. [...] A bug fix directly benefits the user
 
-Either your product is testable and your tests suck, or you have an untestable product. The truth lies somewhere in the middle: there is a symbiotic relationship between a software solution and its tests, where the limiting factor of test quality is the design quality of the solution itself. 
+This frame of mind is **the problem we must solve.** 
 
-To put it in simpler terms, your code is the **model** from which your product is derived. Unit tests leverage that model directly to speak the solution's "native language" and implement semantic tests. Consequently, the more complicated your code/model, the more complicated the relevant test will be.
+The **true** value of a test is the knowledge you gain from running the test. What Google has identified is a set of common challenges to **realizing** the value of that knowledge: 
+- **flaky tests**, which result in partial or incorrect knowledge
+- **slow feedback loops**, which reduce our ability to act on knowledge in a timely manner
+- **maintainability problems**, which reduce the ROI proposition for the business
 
-Where unit tests are implementation-level tests, end-to-end tests are **architecture-level** tests. What is the model we use to write end-to-end tests? It turns out that we implement solutions, but we rarely codify the architecture. If you don't have a model of your architecture, how can you express your tests in the language of that non-existent model? You can't, which leads to end-to-end tests that suffer from all of the issues that Google has highlighted.
+When these challenges are not solved well, they result in ineffective tests that don't surface valuable knowledge. However, refusing to test because your tests are flawed is like refusing to drink water because because your cups and pipes leak: that goal still has value, you just haven't given yourself the means to achieve it. To put it bluntly: either your product is testable and your tests suck, or you have an untestable product. The responsibility for addressing these challenges lies with us, not with our users. 
 
 ## Our Solution
 
-Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our products. This will enable us to create more maintainable and reliable software implementations.
+Ladon is designed to help us take better control of our software development processes. It is intended to let us address the gaps in the explicit codification of our software architectures. By rectifying these lapses in our software structures, we can improve our ability to understand and reason about our overall software products. This will enable us to create more maintainable and reliable software implementations.
 
 The Ladon framework consists of two components:
 * `Modeler` establishes an approach to codifying architecture in the form of **graph models**
