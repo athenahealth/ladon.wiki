@@ -2,16 +2,12 @@
 
 This is a guide on how to install the Ladon framework.
 
-**Note:** Ladon will be published as a `gem` once it is publicly released. Until then, you will have to clone this repo and build/install the gem manually. 
-
-## Manual Install
+## Install
 
 This is simple to do.
 
 1. Install Ruby 2.1+
-2. Clone this repository and `cd` into your clone directory
-4. **Build** the Ladon gem: `gem build ladon.gemspec`
-5. **Install** the built Ladon gem: `gem install ladon-1.0.0.gem`
+2. Run: `gem install -s http://rubygems.athenahealth.com ladon`
 
 ## Validating an Install
 
