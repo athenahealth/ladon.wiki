@@ -15,15 +15,13 @@ In these examples, the models are not atoms, but they help us to comprehend atom
 
 Writing code is simply the practice of modeling: we build code models of the software we want to create. These code models are unique in an important way: **they are implicitly "correct."** This is due to the symbiotic relationship between our code model and its subject: where the common model is a **reaction** to the its subject, our code is the **source** of its subject. The software depends on its code not only to exist, but also to function. There is a symbiotic relationship between a software system and its code that guarantees the accuracy and trustworthiness of the model as it pertains to the software.
 
-You may be wondering, "If we're already have such wonderful models, what is Ladon modeling about?"
-
 ### "Lossy Coding"
 
-Since our code is guaranteed to be an accurate model of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why? 
+If our code is guaranteed to be accurate to the software, then we should be able to use that code to reason about our software. Yet, we are constantly turning out untested, undocumented, broken products. Because of the relationship between code and product, the low quality of our product implies a similarly low quality of our code. Our code may be guaranteed to be *correct*, but that doesn't mean it is *ideal*; it may produce software, but that doesn't mean that the code that produced it is the best it could be!
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
-The low quality of our software implies a symmetrically low quality of our code. Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**: every aspect of a piece of software is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. We often take the lazy route, leaving various aspects of the product implicit based on other code we've already written. 
+ Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**: every aspect of a piece of software is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. We often take the lazy route, leaving various aspects of the product implicit based on other code we've already written. 
 
 The problem here is that we surrender knowledge and control to the depths of model itself: any change to the explicit aspects of the model can mean a change to one of those implicit components, even if that's not what we intended! Besides making our development process prone to "accidents", it is also why we have difficulty reasoning about and maintaining software over time: it's too hard to think about our code, because so much of it is hidden. 
 
