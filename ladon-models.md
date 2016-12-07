@@ -17,17 +17,13 @@ Writing code is simply the practice of modeling: we build code models of the sof
 
 ### "Lossy Coding"
 
-If our code is guaranteed to be accurate to the software, then we should be able to use that code to reason about our software. Yet, we are constantly turning out untested, undocumented, broken products. Because of the relationship between code and product, the low quality of our product implies a similarly low quality of our code. Our code may be guaranteed to be *correct*, but that doesn't mean it is *ideal*; it may produce software, but that doesn't mean that the code that produced it is the best it could be!
+If our code is guaranteed to be accurate to the software, then we should be able to use that code to reason about that software. Yet, we are constantly turning out untested, undocumented, broken products. Our code may be guaranteed to be *correct*, but that doesn't mean it is *ideal*; because of the relationship between code and software, the low quality of our software implies a similarly low quality of our code.
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
- Ladon is based on the belief that we all engage in a practice we're terming **lossy coding**: every aspect of a piece of software is the result of its code, but this doesn't mean that we're explicit in codifying those aspects. We often take the lazy route, leaving various aspects of the product implicit based on other code we've already written. 
+Code has structure, flaws, and issues just like the product itself; the health and quality of our code dictates how useful it is for us to reason about the product through the code. The code you write may produce the software you want, but that doesn't mean the code is a high quality model! For example, one major flaw common in code is "lossy coding": every aspect of the product results from its code, despite many of those aspects never being explicitly captured within the code! Often, some components of the product are implicit in our code, something that is derived from other components of the code or the environment in which it will be used.
 
-The problem here is that we surrender knowledge and control to the depths of model itself: any change to the explicit aspects of the model can mean a change to one of those implicit components, even if that's not what we intended! Besides making our development process prone to "accidents", it is also why we have difficulty reasoning about and maintaining software over time: it's too hard to think about our code, because so much of it is hidden. 
-
-Because of realities like developer turnover and long product lifecycles, these implicit features inevitably shift from "things we know" at the time of writing the code to "things we have to discover" when later reading or maintaining the code. This is "lossy" because the code **is** our knowledge about the product: when that knowledge isn't obvious and explicit, we have lost control and visibility into it, and thus our ability to clearly and easily reason about it.
-
-So where should we start looking to fix this?
+The problem is that this is a surrendering of knowledge and control: any change to the code can mean a change to one of those implicit parts, even if that's not what we intended! Besides making our development process prone to "accidents", it is also why we have difficulty reasoning about and maintaining software over time: it's too hard to think about our code, because so much of it is hidden. Over time, we can even lose track of what we've put in our code, which is a terrible situation to be in.
 
 ### Architecture Modeling
 
