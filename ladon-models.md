@@ -1,31 +1,25 @@
 # Ladon Modeling Overview
 
-This page discusses why and how Ladon encourages you to better model your software.
+Let's discuss why Ladon encourages you to better model your software.
 
 ## What is modeling?
 
-We build models of a subject to help us think about that subject. Each model enables us to reason about its subject, so that we may better understand the subject's design and behavior. 
-
-There are multiple media for representing models:
+We build a **model** of a subject to help us think about that subject. A good model enables us to reason about its subject, and it will evolve over time as we better understand the subject. There are many varieties of models, including:
 * Mental (e.g., the "electron cloud" model of the atom)
 * Electronic (e.g., a web-based atom simulator)
 * Physical (e.g., a scaled physical model of an atom)
 
-These models are not actually atoms, but they help us to comprehend atoms anyway.
-
-There's one major modeling caveat to understand: *our ability to correctly understand and reason about a subject is determined by the quality of the models that we build for it.* Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model. We'll come back to this in a bit.
+In these examples, the models are not atoms, but they help us to comprehend atoms nonetheless. While modeling can be an effective practice, it has limitations: the quality of the model limits the accuracy and value of the information we can derive from it. Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
 
 ## Modeling & Software Development
 
-Fundamentally, software development *is* the practice of modeling: we write code that produces software. The code **is a model** of the software it produces, and coding is simply the practice of creating something *by first creating a model of how it should be understood.*
-
-Our code models are unique in one important way: **they are inherently "correct."** This is due to the nature of the relationship between the model and its subject. In most cases the model is separate from its subject, having been created to represent some system that already exists. However, in our case, the software subject **does not exist** without the code model -- in fact, the subject is derived directly *from* our code. There is a symbiotic relationship between code and product that guarantees that every component of our model is accurate and trustworthy.
+Writing code is simply the practice of modeling: we build code models of the software we want to create. These code models are unique in an important way: **they are implicitly "correct."** This is due to the symbiotic relationship between our code model and its subject: where the common model is a **reaction** to the its subject, our code is the **source** of its subject. The software depends on its code not only to exist, but also to function. There is a symbiotic relationship between a software system and its code that guarantees the accuracy and trustworthiness of the model as it pertains to the software.
 
 You may be wondering, "If we're already have such wonderful models, what is Ladon modeling about?"
 
 ### "Lossy Coding"
 
-Since our code is guaranteed to be an accurate representation of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why? 
+Since our code is guaranteed to be an accurate model of our software, we should be able to use that code to reason about our software. Yet we are constantly turning out untested, undocumented, broken products...why? 
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
