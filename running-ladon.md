@@ -6,7 +6,7 @@ Once you have written an `Automation`, the logical next step is to execute that 
 
 Ladon comes packaged with a simple automation runner, fittingly named `ladon-run`.
 
-When you install the `ladon` gem, the gem installer will automatically add the `ladon-run` command to your `PATH`. The script that is executed is none other than the Ladon `Automation` you can find and review in this repository at `bin/ladon-run.rb`!
+When you install the `ladon` gem, the gem installer will automatically add the `ladon-run` command to your `PATH`. The script that is executed is none other than the Ladon `Automation` you can find and review in this repository at `bin/ladon-run`!
 
 ### Usage
 
