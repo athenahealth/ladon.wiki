@@ -70,6 +70,8 @@ class LoginPage < WebPageState
   # implementation code here, modeling the architecture of this state
   # in a web app example such as this, you might follow the "page object" design pattern
 
+  # example:
+
   # Models the transitions this state can make to other states
   # MUST return a list of Ladon::Modeler::Transition instances.
   def self.transitions
@@ -91,6 +93,14 @@ class LoginPage < WebPageState
         transition.by(&:try_to_log_in)
       end
     ]
+  end
+
+  def can_try_to_log_in?
+    # implementation goes here...
+  end
+
+  def try_to_log_in
+    # implementation goes here...
   end
 end
 ```
