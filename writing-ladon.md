@@ -123,12 +123,28 @@ The class you use to define a model-driven automation is `Ladon::Automator::Mode
 
 At its core, any Ladon `Automation` is simply a series of *phases* of operation, each phase being either required or optional. Using the appropriate `Automation` class, build your skeleton:
 
-
 ```ruby
 class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
+      SETUP_PHASE = :setup # name for the setup phase
+      EXECUTE_PHASE = :execute # name for the execute phase
+      TEARDOWN_PHASE = :teardown # name for the teardown phase
 
+      # Defines the phases that MUST run
+      def self.required_phases
+        [EXECUTE_PHASE]
+      end
+
+      # Defines ALL of the phases of this automation, in the order they should be executed
+      def self.all_phases
+        [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
+      end
+
+      def execute
+      end
 end
 ```
+
+The above is, in fact, the default implementation of all Ladon `Automation`s, and so you could omit all of the code in the `LoginAndLogout` class above except for the definition of the `execute` method!
 
 ---------------------------------------
 
