@@ -139,6 +139,11 @@ class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
         [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
       end
 
+       # true by default; must define to return false for the ladon-run utility to execute this automation
+      def self.abstract?
+        false
+      end
+
       def execute
       end
 end
@@ -146,10 +151,9 @@ end
 
 The above is, in fact, the default implementation of all Ladon `Automation`s, and so you could omit all of the code in the `LoginAndLogout` class above except for the definition of the `execute` method!
 
-## If using a model
+### If using a model
 
 You will need to define the `build_model` phase, which will create a model harnessing the states and transitions you've written. Your automation will be able to drive _through_ this model to accomplish its goals.
-
 
 ```ruby
 class LoginAndLogout < Ladon::Automator::ModelAutomation
@@ -167,6 +171,11 @@ class LoginAndLogout < Ladon::Automator::ModelAutomation
         [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
       end
 
+       # true by default; must define to return false for the ladon-run utility to execute this automation
+      def self.abstract?
+        false
+      end
+
       def execute
       end
 
@@ -180,7 +189,66 @@ end
 
 Now, in any of your automation phases, you can work with your software via `self.model`, calling any of the FSM methods on it to do work!
 
+### Define automation behaviors
 
+All that's left is to implement your actual automation! This involves defining your phases (e.g., `execute` in these examples) and scripting interactions with your software (as well as any side behaviors, such as accessing data on the internet.)
+
+If you're using a `ModelAutomation`, any automation of the software itself should ideally happen through the `self.model` you've defined -- and in fact, if your `build_model` doesn't result in `self.model` being a `Ladon::Modeler::FiniteStateMachine` instance, your automation will die at the `verify_model` phase.
+
+In either case, you can leverage basically any Ruby code you want (and any gems you've installed) in your automations. The following example shows how to use some of the built-in features available to every automation:
+
+```ruby
+class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
+      SETUP_PHASE = :setup # name for the setup phase
+      EXECUTE_PHASE = :execute # name for the execute phase
+      TEARDOWN_PHASE = :teardown # name for the teardown phase
+
+      # Defines the phases that MUST run
+      def self.required_phases
+        [EXECUTE_PHASE]
+      end
+
+      # Defines ALL of the phases of this automation, in the order they should be executed
+      def self.all_phases
+        [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
+      end
+
+       # true by default; must define to return false for the ladon-run utility to execute this automation
+      def self.abstract?
+        false
+      end
+
+      def execute
+        # every automation has a Result object retaining observations made while the automation runs
+        @result
+
+        # you can record arbitrary Ruby objects -- KEY and DATA can both be any Ruby object
+        # NOTE: when using the default ladon-run utility, these arbitrary objects should have standard serialization methods
+        # (e.g., to_s, to_h, to_json, etc etc etc)
+        @result.record_data(KEY, DATA)
+
+        # see the Logger API docs for other supported log levels
+        @log.warn('Some message here') 
+
+        # will record begin/end time observed when running the given code block
+        @timer.for('Some label here') { some_code_here }
+
+        # If an automation is able to run to completion, its @result will be marked SUCCESS
+        # If an unhandled error occurs, the @result will be marked ERROR
+        # To define failure cases, write ASSERTIONS, which will mark @result FAILURE if they are not met
+        # This pattern is useful for distinguishing "noise" from what your automation considers a real failure
+        assert('Some label explaining the assertion') do
+          # an assert PASSES if and ONLY if the block returns true (not truthy)
+        end
+
+        # assertions are sandboxed by default; if there's a failure, it will note it and continue trying to execute your automation
+        # you can also make a "halting" assert, which will raise an Exception and cause the current phase to short circuit.
+        hard_assert('Some label explaining the assertion') do
+          # code that you assert should work
+        end
+      end
+end
+```
 
 ---------------------------------------
 
