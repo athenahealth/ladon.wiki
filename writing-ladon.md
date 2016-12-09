@@ -107,6 +107,29 @@ end
 
 # Automations
 
+To begin automating, you need to determine whether or not you want the benefits of automating through a model. Generally, you do want to use a model -- however, your use cases may vary. If you expect the system being automated to be very stable, you *can* opt not to model it. *Beware:* this may lead to flakiness, instability, or maintainability problems in your automations if you make the wrong choice.
+
+## If not using a model
+
+Bold move! The class you use to define an automation that doesn't leverage a model is: `Ladon::Automator::Automation`. Create a subclass of this and name it something that appropriately represents the procedure you are going to automate.
+
+## If using a model
+
+The model needs to exist. Follow the workflow above to create a model of the system you want to automate; it should model all of the behavior of the software that you will leverage in your automation.
+
+The class you use to define a model-driven automation is `Ladon::Automator::ModelAutomation`. 
+
+## Create your automation script skeleton
+
+At its core, any Ladon `Automation` is simply a series of *phases* of operation, each phase being either required or optional. Using the appropriate `Automation` class, build your skeleton:
+
+
+```ruby
+class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
+
+end
+```
+
 ---------------------------------------
 
 **Next:** [Running Ladon](running-ladon) 
