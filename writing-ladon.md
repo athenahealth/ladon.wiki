@@ -146,6 +146,40 @@ end
 
 The above is, in fact, the default implementation of all Ladon `Automation`s, and so you could omit all of the code in the `LoginAndLogout` class above except for the definition of the `execute` method!
 
+## If using a model
+
+You will need to define the `build_model` phase, which will create a model harnessing the states and transitions you've written. Your automation will be able to drive _through_ this model to accomplish its goals.
+
+
+```ruby
+class LoginAndLogout < Ladon::Automator::ModelAutomation
+      SETUP_PHASE = :setup # name for the setup phase
+      EXECUTE_PHASE = :execute # name for the execute phase
+      TEARDOWN_PHASE = :teardown # name for the teardown phase
+
+      # Defines the phases that MUST run
+      def self.required_phases
+        [EXECUTE_PHASE]
+      end
+
+      # Defines ALL of the phases of this automation, in the order they should be executed
+      def self.all_phases
+        [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
+      end
+
+      def execute
+      end
+
+      # Builds the model that will represent the web application
+      def build_model
+        self.model = Ladon::Modeler::FiniteStateMachine.new
+        # use methods of self.model to load a starting state (at a minimum)
+      end
+end
+```
+
+Now, in any of your automation phases, you can work with your software via `self.model`, calling any of the FSM methods on it to do work!
+
 ---------------------------------------
 
 **Next:** [Running Ladon](running-ladon) 
