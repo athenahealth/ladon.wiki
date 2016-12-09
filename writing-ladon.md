@@ -41,6 +41,16 @@ end
 class LoginPage < WebPageState
   # implementation code here, modeling the architecture of this state
   # in a web app example such as this, you might follow the "page object" design pattern
+
+  # example:
+
+  def can_try_to_log_in?
+    # implementation goes here...
+  end
+
+  def try_to_log_in
+    # implementation goes here...
+  end
 end
 
 # Models a hypothetical dashboard page
@@ -48,7 +58,7 @@ class DashboardPage < WebPageState
 end
 ```
 
-### Model transitions for your states (as applicable)
+### Use `Ladon::Modeler::Transition` to model the transitions for your states
 
 Once you have two or more states drawn up, and you've defined architecture and mapped it to behaviors, you can model the connections between those states. In Ladon, you do this by encoding outbound **transitions** on the source state via the class-level method `self.transitions`.
 
@@ -65,7 +75,20 @@ class LoginPage < WebPageState
   def self.transitions
     [
       Transition.new do |transition|
-        transition.
+
+        # tell your transition where to find the source for the target state type
+        transition.to_load_target_state_type do
+          require 'path/to/dashboard/page.rb'
+        end
+
+        # tell your transition how to identify the target state class type
+        transition.to_identify_target_state_type { DashboardPage }
+
+        # tell your transition when the current state can make this transition
+        transition.when(&:can_try_to_log_in?)
+
+        # tell your transition what needs to happen to make the software change to the target state
+        transition.by(&:try_to_log_in)
       end
     ]
   end
