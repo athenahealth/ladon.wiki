@@ -60,4 +60,4 @@ Being able to differentiate this "noise" from true failures is critical to deriv
 
 ---------------------------------------
 
-**Next:** [Case Study: Web App Testing](case-study) 
+**Next:** [Installing Ladon](installing-ladon) 
