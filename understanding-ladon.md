@@ -13,4 +13,3 @@ To this end, Ladon establishes a development approach involving two simple steps
 1. [Ladon Philosophy](ladon-philosophy) - Discusses the rationale that drove the creation of the Ladon project
 2. [Overview: Ladon Models](ladon-models) - Discusses Ladon-style modeling
 3. [Overview: Ladon Automations](ladon-automations) - Discusses Ladon-style automation scripting
-4. [Case Study - Web App Testing](case-study)
