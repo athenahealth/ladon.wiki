@@ -12,8 +12,9 @@ Ladon 1.0 is not tightly coupled with Web Application testing, as the Beta was. 
 
 ### Removed
 
-The following has been moved to `ladon-watir`:
-- `harness.rb`
+The `harness.rb` runner is replaced by `ladon-run`; see [the "Running Ladon" docs](#running-ladon).
+
+The following components have been moved to `ladon-watir`:
 - `browser.rb` / `Ladon::Core::Browser`
 - Dependencies on:
   - `selenium-webdriver`
