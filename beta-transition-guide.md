@@ -1,6 +1,6 @@
 # Ladon Beta Transition Guide
 
-If you used the Beta, moving to 1.0 should be fairly straightforward. Ladon 1.0 is primarily a rewrite of the Beta to clean up its design, and to add features and power that the Beta lacked. Conceptually, Ladon remains the same.
+If you used the Beta, moving to 1.0 should be fairly straightforward. Ladon 1.0 is primarily a rewrite of the Beta to clean up its design, and to add features and power that the Beta lacked. Read on for guidance on what's new.
 
 ## What's Changed?
 
