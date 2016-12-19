@@ -1,6 +1,25 @@
-# Ladon Changelist / Transition Guide
+# Ladon Beta Transition Guide
 
-This page describes the primary differences between the Ladon Beta and it's subsequent 1.0 release. It also describes suggested ways to address updating existing Beta code to the 1.0 release.
+If you used the Beta, moving to 1.0 should be fairly straightforward. Ladon 1.0 is primarily a rewrite of the Beta to clean up its design, and to add features and power that the Beta lacked. Conceptually, Ladon remains the same.
+
+## What's Changed?
+
+### Purpose
+
+Ladon 1.0 is not tightly coupled with Web Application testing, as the Beta was. The ideas Ladon brings to web app testing are useful outside of that context, so the framework has been generalized to fulfill other needs too. 
+
+*To use Ladon for web app testing, use it in conjunction with [the ladon-watir project](https://gitlab.athenahealth.com/ladon/ladon-watir).*
+
+### Removed
+
+- `harness.rb` -- see the ["Running Ladon"](running-ladon) page for how to run 1.0 style automations
+
+### Renamed
+
+| Beta Name | 1.0 Name | Notes |
+| -------------- | --------------| -------- |
+| `Ladon::Core::TestBase` | `Ladon::Automator::Automation` | See also: `Ladon::Automator::ModelAutomation` |
+| `Ladon::Core::PageObjectBase` | `Ladon::Watir::PageObjectState` | See the `ladon-watir` project for `PageObjectState` |
 
 ## Running Ladon scripts
 
