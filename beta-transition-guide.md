@@ -6,13 +6,13 @@ If you used the Beta, moving to 1.0 should be fairly straightforward. Ladon 1.0 
 
 ### Purpose
 
-Ladon 1.0 is not tightly coupled with Web Application testing, as the Beta was. The ideas Ladon brings to web app testing are useful outside of that context, so the framework has been generalized to fulfill other needs too. 
+Ladon is no longer necessarily a "testing" framework -- it is an automation framework. Ladon 1.0 is not tightly coupled with Web Application testing, as the Beta was. The ideas Ladon brings to web app testing are useful outside of that context, so the framework has been generalized to fulfill other needs too. 
 
 **To use Ladon for web app testing:** use it in conjunction with [the ladon-watir project](https://gitlab.athenahealth.com/ladon/ladon-watir).
 
 ### Terminology
 
-Ladon is no longer necessarily a "testing" framework -- it is an automation framework. Automated testing is one type of automation, but not all. Since the purpose has changed, so has the terminology: `Ladon::Core::TestBase` is replaced by `Ladon::Automator::Automation` and `Ladon::Automator::ModelAutomation`.
+Since automated testing is merely one type of automation, we don't call things "tests"; accordingly, `Ladon::Core::TestBase` is replaced by `Ladon::Automator::Automation` and `Ladon::Automator::ModelAutomation`.
 
 ### Removed
 
