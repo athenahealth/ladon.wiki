@@ -16,7 +16,8 @@ Since automated testing is merely one type of automation, we don't call things "
 
 ### Removed
 
-The `harness.rb` runner is replaced; see [the "Running Ladon" docs](#running-ladon).
+- The `harness.rb` runner is replaced; see [the "Running Ladon" docs](#running-ladon).
+- `can_transition` and `transition_to`; transitions are now first-class citizens, represented as instances. See [the "Writing Ladon" docs](#writing-ladon).
 
 ### Relocated
 
