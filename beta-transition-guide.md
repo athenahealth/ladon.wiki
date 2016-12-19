@@ -20,7 +20,7 @@ The `harness.rb` runner is replaced; see [the "Running Ladon" docs](#running-lad
 
 ### Relocated
 
-The following components have been moved to `ladon-watir`:
+The following components have been moved to [the ladon-watir project](https://gitlab.athenahealth.com/ladon/ladon-watir):
 - `Ladon::Core::Browser`
 - `Ladon::Core::PageObjectBase` (renamed to `Ladon::Watir::PageObjectState`)
 - Dependencies on:
