@@ -10,31 +10,31 @@ Ladon 1.0 is not tightly coupled with Web Application testing, as the Beta was. 
 
 **To use Ladon for web app testing:** use it in conjunction with [the ladon-watir project](https://gitlab.athenahealth.com/ladon/ladon-watir).
 
+### Terminology
+
+Ladon is no longer necessarily a "testing" framework -- it is an automation framework. Automated testing is one type of automation, but not all. Since the purpose has changed, so has the terminology: `Ladon::Core::TestBase` is replaced by `Ladon::Automator::Automation` and `Ladon::Automator::ModelAutomation`.
+
 ### Removed
 
-The `harness.rb` runner is replaced by `ladon-run`; see [the "Running Ladon" docs](#running-ladon).
+The `harness.rb` runner is replaced; see [the "Running Ladon" docs](#running-ladon).
+
+### Relocated
 
 The following components have been moved to `ladon-watir`:
-- `browser.rb` / `Ladon::Core::Browser`
+- `Ladon::Core::Browser`
+- `Ladon::Core::PageObjectBase` (renamed to `Ladon::Watir::PageObjectState`)
 - Dependencies on:
   - `selenium-webdriver`
   - `watir-webdriver`
   - `page-object`
 
-### Renamed
-
-| Beta Name | 1.0 Name | Notes |
-| -------------- | --------------| -------- |
-| `Ladon::Core::TestBase` | `Ladon::Automator::Automation` | See also: `Ladon::Automator::ModelAutomation` |
-| `Ladon::Core::PageObjectBase` | `Ladon::Watir::PageObjectState` | See the `ladon-watir` project for `PageObjectState` |
-
-## Beta aspects removed
+### Nuances
 
 - No more `@test_run`. Your `Automation`s and `ModelAutomation`s **are** your `@test_run` when they're running. That means `assert`, `log`, etc., are all methods to be called on your automation itself
-  - `State`s (or Page Objects, as we called them in the Beta) do not have built-in access to a `@test_run` anymore. You **can** opt to give your States access to your Automation, but you should seriously consider whether or not you want your model to have power over your automation.
 - No more `start_timer` or `finish_timer` methods; `@timer` now has a single `for(name)` method that takes a block and automatically records its start and end times
+- `State`s (or Page Objects, as we called them in the Beta) do not have built-in access to a `@test_run` anymore. You **can** opt to give your States access to your Automation, but you should seriously consider whether or not you want your model to have power over your automation.
 
-## 1.0 New Features & Additions
+## New Features & Additions
 
 - Support for `Flags`: a solution for specifying arguments to Automations, requiring explicit defaults
 - `Graph`s and `FiniteStateMachine`s as first-class citizens (as opposed to implicit graphs as used in the Beta)
