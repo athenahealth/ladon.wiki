@@ -1,6 +1,10 @@
-# Ladon Beta Transition Guide
+# Ladon Beta --> 1.0 Change Guide
 
-If you used the Beta, moving to 1.0 should be fairly straightforward. Ladon 1.0 is primarily a rewrite of the Beta to clean up its design, and to add features and power that the Beta lacked. Read on for guidance on what's new.
+Some things have changed. We learned a lot from the Beta, and rewrote Ladon (hence "1.0") to add features and address issues. Conceptually, the Ladon framework is the same; however, the manner of implementation has changed.
+
+Read on for more details.
+
+[Or, skip straight to the athenaNet migration guide](https://gitlab.athenahealth.com/ladon/athenanet-automations/wikis/beta-transition-guide)
 
 ## What's Changed?
 
