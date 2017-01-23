@@ -2,9 +2,9 @@
 
 Software is **complicated**. We and our users can agree upon that, but that is sadly often where our agreement ends. We can rarely find common ground on fundamentals such as *what it does*, *how it works*, and even *whether it works.* 
 
-This doesn't appear to be rooted in any lack of talent, drive, or passion, so there must be a breakdown somewhere in our processes causing this predicament. The idea that we need to improve how we work isn't new. Software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. However, the conflict between user and creator persists.
+This doesn't appear to be rooted in any lack of talent, drive, or passion on the part of software creators. This predicament must then be caused by some breakdown in our processes. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. However, the conflict between software creator and consumer persists.
 
-Enter the **Ladon philosophy**: how we construct and maintain our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and functional deficiencies in that software.
+Enter **Ladon**, which attempts to address one major issue: how we construct and maintain our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and functional deficiencies in that software.
 
 ## The Symptoms
 
