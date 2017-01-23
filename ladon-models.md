@@ -4,16 +4,19 @@ Let's discuss why Ladon encourages you to better model your software.
 
 ## What is modeling?
 
-We build a **model** of a subject to help us think about that subject. A good model enables us to reason about its subject, and it will evolve over time as we better understand the subject. There are many varieties of models, including:
+We build a **conceptual model** of a subject to help us think about that subject. A good model enables us to reason about its subject, and it will evolve over time as we better understand the subject. There are many varieties of models, including:
 * Mental (e.g., the "electron cloud" model of the atom)
-* Electronic (e.g., a web-based atom simulator)
 * Physical (e.g., a scaled physical model of an atom)
+* Electronic (e.g., a web-based atom simulator)
 
-In these examples, the models are not atoms, but they help us to comprehend atoms nonetheless. While modeling can be an effective practice, it has limitations: the quality of the model limits the accuracy and value of the information we can derive from it. Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+In these examples, the models are not actually atoms, but they help us to comprehend atoms nonetheless. A model's value is in the accuracy and quality of the information we can derive from it. Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
 
 ## Modeling & Software Development
 
-Writing code is simply the practice of modeling: we build code models of the software we want to create. These code models are unique in an important way: **they are implicitly "correct."** This is due to the symbiotic relationship between our code model and its subject: where the common model is a **reaction** to the its subject, our code is the **source** of its subject. The software depends on its code not only to exist, but also to function. There is a symbiotic relationship between a software system and its code that guarantees the accuracy and trustworthiness of the model as it pertains to the software.
+The code we write forms a model of our *knowledge*, specifically the knowledge of how to solve a given problem. Note that in this scenario, the code is *NOT* a model of the software it produces; because the software is _derived_ from the code, a piece of software and its code are effectively the same thing. This is an important distinction because it can help guide us in designing our solution: if our software doesn't do what we want, one of the following has occurred:
+- The code is wrong (either broken or inaccurate to the solution)
+- The solution is wrong
+- The solution is poorly designed
 
 ### "Lossy Coding"
 
