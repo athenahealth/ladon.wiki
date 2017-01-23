@@ -20,7 +20,7 @@ The code we write forms a model of our *knowledge*, specifically the knowledge o
 
 ### "Lossy Coding"
 
-If our code is guaranteed to be accurate to the software, then we should be able to use that code to reason about that software. Yet, we are constantly turning out untested, undocumented, broken products. Our code may be guaranteed to be *correct*, but that doesn't mean it is *ideal*; because of the relationship between code and software, the low quality of our software implies a similarly low quality of our code.
+When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, yet we are constantly turning out untested, undocumented, and/or broken software! If our goal is to solve problems, we should be able to verify our solutions, right?
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
