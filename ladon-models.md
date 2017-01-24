@@ -1,24 +1,34 @@
 # Ladon Modeling Overview
 
-Let's discuss why Ladon encourages you to better model your software.
+Let's discuss what modeling is, and why Ladon encourages you to build better models!
 
 ## What is modeling?
 
-We build a **conceptual model** of a subject to help us think about that subject. A good model enables us to reason about its subject, and it will evolve over time as we better understand the subject. There are many varieties of models, including:
+We typically build a **conceptual model** of a _subject_ to help us better understand that subject. A good model enables us to reason about its subject, and it will evolve over time as we better understand the subject. There are many varieties of models, including:
 * Mental (e.g., the "electron cloud" model of the atom)
 * Physical (e.g., a scaled physical model of an atom)
 * Electronic (e.g., a web-based atom simulator)
 
-In these examples, the models are not actually atoms, but they help us to comprehend atoms nonetheless. A model's value is in the accuracy and quality of the information we can derive from it. Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model.
+In these examples, the models are not actually atoms, but they help us to comprehend atoms nonetheless. A model's value is in the accuracy and quality of the information we can derive from it. Any inaccuracy, omission, or deviation between the model and its subject is a weakness that impairs the quality and depth of the knowledge we can gain from the model. This is why a model may change so much - as our understanding of the subject improves, we refine our model for higher accuracy in order to derive greater value from it.
 
 ## Modeling & Software Development
 
-The code we write forms a model of our *knowledge*, specifically the knowledge of how to solve a given problem. Note that in this scenario, the code is *NOT* a model of the software it produces; because the software is _derived_ from the code, a piece of software and its code are effectively the same thing. This is an important distinction because it can help guide us in designing our solution: if our software doesn't do what we want, one of the following has occurred:
-- The code is wrong (either broken or inaccurate to the solution)
-- The solution is wrong
-- The solution is poorly designed
+When we write code, we are modeling our solution for a given problem. This is a special type of model because of its malleability and actionability; it is easy to refine our coded model, and we can derive from it a tool (software) that actually performs the solution as we have coded it. This is what makes development so fun: we can be refine our solution rapidly because code is easy to modify, and we can derive a new version of the tool practically instantly.
+
+### Testing
+
+With such an awesome power at our disposal, we must be aware that having _a solution_ does not mean we have a _good solution_, or even a _correct solution_! There are a number of breakdowns that often occur in the development process:
+- **The solution can be wrong:** no matter how good your code is, if it is a broken model of the solution, it won't do what we want
+- **The code can be objectively broken:** structural defects in the code can render an otherwise acceptable solution invalid
+- **The code can be limited:** it is feasible that we have a "correct" solution, but the model we have built out of code does not result in a tool that suits our needs.
 
 ### "Lossy Coding"
+
+Those issues are **the reason** for testing: it is our responsibility to prove that our solution is right, that we have modeled it correctly, and that it fits the needs of the situations it will be used in. Without testing our solution, we don't know that we have solved the problem. In the software industry, failing to test implies that we're giving away or charging money for unproven solutions; the former is indicative of a lack of investment and effort, while the latter is unethical at best.
+
+
+
+
 
 When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, yet we are constantly turning out untested, undocumented, and/or broken software! If our goal is to solve problems, we should be able to verify our solutions, right?
 
