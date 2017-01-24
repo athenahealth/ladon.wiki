@@ -60,7 +60,7 @@ end
 
 ### Use `Ladon::Modeler::Transition` to model the transitions for your states
 
-Once you have two or more states drawn up, and you've defined architecture and mapped it to behaviors, you can model the connections between those states. In Ladon, you do this by encoding outbound **transitions** on the source state via the class-level method `self.transitions`.
+Once you have two or more states drawn up, and you've defined architecture and mapped it to behaviors, you can model the connections between those states. In Ladon, you do this by declaring outbound **transitions** on the source state.
 
 Example:
 
@@ -72,27 +72,18 @@ class LoginPage < WebPageState
 
   # example:
 
-  # Models the transitions this state can make to other states
-  # MUST return a list of Ladon::Modeler::Transition instances.
-  def self.transitions
-    [
-      Transition.new do |transition|
+  # tell your transition how to identify the target state class type
+  transition 'DashboardPage' do |t|
+    # tell your transition where to find the source for the target state type
+    t.target_loader do
+      require 'path/to/dashboard/page.rb'
+    end
 
-        # tell your transition where to find the source for the target state type
-        transition.to_load_target_state_type do
-          require 'path/to/dashboard/page.rb'
-        end
+    # tell your transition when the current state can make this transition
+    t.when(&:can_try_to_log_in?)
 
-        # tell your transition how to identify the target state class type
-        transition.to_identify_target_state_type { DashboardPage }
-
-        # tell your transition when the current state can make this transition
-        transition.when(&:can_try_to_log_in?)
-
-        # tell your transition what needs to happen to make the software change to the target state
-        transition.by(&:try_to_log_in)
-      end
-    ]
+    # tell your transition what needs to happen to make the software change to the target state
+    t.by(&:try_to_log_in)
   end
 
   def can_try_to_log_in?
@@ -103,6 +94,34 @@ class LoginPage < WebPageState
     # implementation goes here...
   end
 end
+```
+
+This is syntactic sugar for encoding transitions via the class-level method `self.transitions`. Example:
+
+```ruby
+class LoginPage < WebPageState
+  # Models the transitions this state can make to other states
+  # MUST return a list of Ladon::Modeler::Transition instances.
+  def self.transitions
+    [
+      Transition.new do |transition|
+
+        # tell your transition where to find the source for the target state type
+        transition.target_loader do
+          require 'path/to/dashboard/page.rb'
+        end
+
+        # tell your transition how to identify the target state class type
+        transition.target_identifier { DashboardPage }
+
+        # tell your transition when the current state can make this transition
+        transition.when(&:can_try_to_log_in?)
+
+        # tell your transition what needs to happen to make the software change to the target state
+        transition.by(&:try_to_log_in)
+      end
+    ]
+  end
 ```
 
 ## Automations
@@ -139,11 +158,6 @@ class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
         [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
       end
 
-       # true by default; must define to return false for the ladon-run utility to execute this automation
-      def self.abstract?
-        false
-      end
-
       def execute
       end
 end
@@ -169,11 +183,6 @@ class LoginAndLogout < Ladon::Automator::ModelAutomation
       # Defines ALL of the phases of this automation, in the order they should be executed
       def self.all_phases
         [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
-      end
-
-       # true by default; must define to return false for the ladon-run utility to execute this automation
-      def self.abstract?
-        false
       end
 
       def execute
@@ -211,11 +220,6 @@ class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
       # Defines ALL of the phases of this automation, in the order they should be executed
       def self.all_phases
         [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
-      end
-
-       # true by default; must define to return false for the ladon-run utility to execute this automation
-      def self.abstract?
-        false
       end
 
       def execute
