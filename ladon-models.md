@@ -24,12 +24,13 @@ With such an awesome power at our disposal, we must be aware that having _a solu
 
 Without testing our solution, we don't know that it solves the problem. Failing to test implies that we're delivering unproven solutions, which is lazy at best, and probably unethical. Yet here we are as an industry, frequently turning out untested, undocumented, and/or broken software! If our goal is to solve problems, we should be able to verify our solutions, right?
 
-As we know from reading Google's article (and from our own professional lives), we _do_ test our software...sort of. There are many approaches to testing our code, some approaches being **much** easier than others. Often, the easiest approaches are chosen - as evidenced in that Google article itself! If Google is right, _end-to-end tests are too hard to do effectively and sustainably._ Something about that just seems off - how can it be infeasible to perform an entire type of testing well?
+As we know from reading Google's article (and from our own professional lives), we _do_ test our software...sort of. There are many approaches to testing our code, some approaches being **much** easier than others. Often, the easiest approaches are chosen - as evidenced in that Google article itself! But if Google is right, _end-to-end tests are too hard to do effectively and sustainably._ Something about that just seems off - how can it be infeasible to perform an entire type of testing well?
 
 ### "Lossy Coding"
 
-
-
+When it comes to software, there are two basic ways to validate our solutions:
+1. Test through the code
+2. Test through the software
 
 When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, 
 
