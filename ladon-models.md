@@ -26,29 +26,27 @@ Without testing our solution, we don't know that it solves the problem. Failing 
 
 As we know from reading Google's article (and from our own professional lives), we _do_ test our software...sort of. There are many approaches to testing our code, some approaches being **much** easier than others. Often, the easiest approaches are chosen - as evidenced in that Google article itself! But if Google is right, _end-to-end tests are too hard to do effectively and sustainably._ Something about that just seems off - how can it be infeasible to perform an entire type of testing well?
 
-### "Lossy Coding"
+### Incomplete Coding
 
-When it comes to software, there are two basic ways to validate our solutions:
-1. Test through the code
-2. Test through the software
+There are two ways of coming at the problem of software testing:
+1. Write tests that use your code
+2. Write tests that use your software
 
-When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, 
+This dichotomy is the biggest problem with sustainable end-to-end testing -- typically, end-to-end tests work through the software, rather than the code. Unit tests typically work through the code, and Google contends that unit tests are effective and practical! So, what is the difference between these two approaches that makes unit tests practical, and end-to-end tests impractical?
 
-> Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
+The answer is this: because the unit tests integrate directly with the code itself, they are simply *better*. Tests that directly interface with your code are easier to maintain, because all of the benefits of static analysis that exist with your code now extend to your tests, too. If a test fails, there is a lot of structure that can help you diagnose how, where, and why the failure occurred. 
 
-Code has structure, flaws, and issues just like the product itself; the health and quality of our code dictates how useful it is for us to reason about the product through the code. The code you write may produce the software you want, but that doesn't mean the code is a high quality model! For example, one major flaw common in code is "lossy coding": every aspect of the product results from its code, despite many of those aspects never being explicitly captured within the code! Often, some components of the product are implicit in our code, something that is derived from other components of the code or the environment in which it will be used.
+When your tests do _not_ integrate with your code, they must then know things about your code; typically, this knowledge manifests itself as a DSL in end-to-end tests which describe how to work with the software the code produces.
 
-The problem is that this is a surrendering of knowledge and control: any change to the code can mean a change to one of those implicit parts, even if that's not what we intended! Besides making our development process prone to "accidents", it is also why we have difficulty reasoning about and maintaining software over time: it's too hard to think about our code, because so much of it is hidden. Over time, we can even lose track of what we've put in our code, which is a terrible situation to be in.
+--------------- TODO below
 
-### Architecture Modeling
+Contrast this with the common end-to-end testing approach, in which the tests build up their own language to describe how the software works. This is problematic, because this language is not "official" -- only the code itself is an official language. When the code changes, the language in our tests must too; because they are separate entities, it is impossible
 
-One often-implicit code aspect is **architecture**: all software has it, but we rarely explicitly codify it. Tools such as [UML](https://en.wikipedia.org/wiki/Unified_Modeling_Language) exist to document software architectures, because it turns out that architecture is important. Though better than nothing, these tools have met with limited success and serious concerns about their usefulness. By the time we complete our UML model, it is invalidated by changes to the code.
+Contrast this to a testing strategy that works through the software, cutting out the code, as is common with end-to-end tests. These tests typically use a language that is detached from the language used to write the software. As a result, these tests end up becoming a domain-specific language (DSL) for describing the features and behaviors of the software. This is fine, and totally natural - in fact, this is a good model of how users currently come to understand the software we throw at them. 
 
-With this approach, we will always experience this problem. Code is the authoritative source of knowledge regarding the software it produces; *every* part of it is a *fact* of the product, a fundamental aspect that cannot be invalidated. This is in contrast to all things living outside of the code model, such as this UML-style architecture documentation. Such solutions suffer in practice because they are not integrated with the model it documents, and is therefore subject to every form of "out-of-sync" failure imaginable. Anything that knows something about a piece of software without deriving that knowledge from the code reduces to mere conjecture.
+But what happens to these tests when the code changes? Since the software is derived from the code, the software has also changed. This implies that our hypothetical DSL must also change to match, if our end-to-end tests are to continue functioning. The lack of a tight coupling
 
-This applies to documentation and testing, as well. If we don't codify our feature set architecture, we don't have a "language" to describe those features, so our end-to-end tests can't speak it like unit tests speak the "languages" of our units. How can we expect to write an end-to-end test, if we don't have an end-to-end model?
-
-In short, this is the whole point: "lossy coding" is not only a lazy practice, but also a detrimental one. This is what Ladon modeling is all about: giving us the tools to codify our architectures so they can be leveraged for sustainable, effective reasoning about the software we create.
+This means that any part of that DSL our tests use may now be invalidated; because that DSL  is not coupled with the language the software itself is built in, there's no easy way to know which parts have actually been invalidated.
 
 ## What are Ladon Models?
 
