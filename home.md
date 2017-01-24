@@ -2,9 +2,9 @@
 
 [![build status](https://gitlab.athenahealth.com/ladon/ladon/badges/master/build.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master) [![coverage report](https://gitlab.athenahealth.com/ladon/ladon/badges/master/coverage.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master)
 
-The Ladon framework provides tools for **modeling** the structure and behavior of a software system. The code we write establishes what our software can do; Ladon models augment that code by defining the architectural rules that govern when and how it can do those things. These models are also executable - you can point your model at your software, and interact with the model to drive the software. In simplest possible terms, each Ladon model you create is an interactive guide to using your software.
+The Ladon framework provides tools for **modeling** how to use software systems. When you build a Ladon **model** for some piece of software, you are creating an authoritative knowledge base that documents what the software is designed to do, as well as when and how it can do those things. Each model created this way can facilitate interaction with instances of the software it models.
 
-Once you have the power to interact with your software through a model, you will almost certainly want to use it to drive some form of automation - for example, the large variety of end-to-end style testing strategies that exist. For this reason, Ladon also provides tools for **automating** through Ladon models; these tools include automation scripting, as well as implementations of common empirical analysis such as timing, logging, and so on!
+Since these models have that power, it means that they can be a basis for automating that software. For this reason, Ladon also exposes tools for **automating** software through these models. The automations you write in Ladon have access to essential built-in tools for recording empirical observations during execution. 
 
 ## Table of Contents
 
