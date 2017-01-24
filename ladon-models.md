@@ -22,15 +22,24 @@ With such an awesome power at our disposal, we must be aware that having _a solu
 - **The code can be objectively broken:** structural defects in the code can render an otherwise acceptable solution invalid
 - **The code can be limited:** it is feasible that we have a "correct" solution, but the model we have built out of code does not result in a tool that suits our needs.
 
-### "Lossy Coding"
-
 Those issues are **the reason** for testing: it is our responsibility to prove that our solution is right, that we have modeled it correctly, and that it fits the needs of the situations it will be used in. Without testing our solution, we don't know that we have solved the problem. In the software industry, failing to test implies that we're giving away or charging money for unproven solutions; the former is indicative of a lack of investment and effort, while the latter is unethical at best.
 
+Yet here we are as an industry, constantly turning out untested, undocumented, and/or broken software! If our goal is to solve problems, we should be able to verify our solutions, right?
+
+As we know from reading Google's article (and from our own professional lives), we _do_ test our software...sort of. There are many approaches to testing our code, some approaches being **much** easier than others. Often, the easiest approaches are chosen - as evidenced in that Google article itself!
+
+On the surface, choosing to emphasize one strategy over another sounds fine; you might think it is their decision how to test, and as long as testing is being done, what is the big deal? The problem is that _difficulty_ is not the only variable across testing strategies! Each different approach to testing has a scope, a goal, and something that the test proves. The last component is the most important: if different testing strategies prove different things, then there is **no relationship** between what constitutes effective testing across multiple paradigms.
+
+To put that in plainer terms: Google is right to argue that you need a mix of unit, integration, and end-to-end tests, but it is wrong to imply that there is some relationship between those categories of tests. As we noted at the top of this section, there are a number of ways that our solution/code/software can be "wrong"; no one testing paradigm will cover all of those possibilities. Unit tests are nice, but they do not prove anything about the solution as an ecosystem.
+
+If Google is right, _end-to-end tests are too hard to do effectively and sustainably._ Something about that just seems off - how can it be impossible to perform an entire class of testing?
+
+### "Lossy Coding"
 
 
 
 
-When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, yet we are constantly turning out untested, undocumented, and/or broken software! If our goal is to solve problems, we should be able to verify our solutions, right?
+When we write code, we're specifying an approach to solving a specific problem. As the above list indicates, we can mess up in a number of ways, 
 
 > Our ability to correctly understand and reason about something is directly tied to the quality of the model that we build for it.
 
