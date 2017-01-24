@@ -1,12 +1,6 @@
 # Understanding Ladon
 
-Ladon is designed to highlight and address weaknesses in how software vendors create, maintain, and automate software. The weaknesses this project aims to address are pervasive in our industry and disruptive to producing high-quality, sustainable software products. 
-
-In simple terms, Ladon is an attempt to encourage us to be smarter about how we do our jobs. To achieve this purpose, Ladon establishes a development approach involving two simple steps:
-1. Architecture Modeling
-2. Model-Driven Automation
-
-**Read the pages listed below for complete information on these topics.**
+Ladon is a framework designed to help us more completely codify our software. By being more thorough in how we write our code, we will be able to better work with and reason about the software we produce.
 
 ## Table of Contents
 
