@@ -6,7 +6,7 @@ This is a guide on how to install the Ladon framework.
 
 This is simple to do.
 
-1. Install Ruby 2.1+
+1. Install Ruby 2.1+; [RVM](https://rvm.io/rvm/install) is a good tool for the unfamiliar.
 2. Run: `gem install -s http://rubygems.athenahealth.com ladon --prerelease -v "1.0.0.rc.2"`
 
 ## Validating an Install
