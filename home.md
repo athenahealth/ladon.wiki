@@ -6,15 +6,11 @@ The Ladon framework provides tools for **modeling** how to use software systems.
 
 Since these models have that power, it means that they can be a basis for automating that software. For this reason, Ladon also exposes tools for **automating** software through these models. The automations you write in Ladon have access to essential built-in tools for recording empirical observations during execution. 
 
-## Table of Contents
+## Getting Started
 
-1. [Understanding Ladon](understanding-ladon) - Describes the Ladon philosophy and the mission behind Ladon.
-2. [Installing Ladon](installing-ladon) - Describes how to install the Ladon framework.
-3. [Writing Ladon](writing-ladon) - Describes how to write Ladon models and automations.
-4. [Running Ladon](running-ladon) - Describes how to run Ladon automations to exercise your software.
-5. [Contributing to Ladon](contributing-to-ladon) - Describes the project itself from a core development perspective. Contributions welcome!
+Ladon was designed to solve a problem, and getting the backstory may be helpful. If you want to get caught up with the theory behind Ladon before you get started, [feel free to read up on it.](understanding-ladon)
 
-**Note:** every `Table of Contents` you encounter on this wiki is also a suggestion of the order in which you should read the sections to which they link. ;)
+If you prefer to get up and running quickly, you can skip ahead to the [Installing Ladon](installing-ladon) documentation. Once you have Ladon installed, you can move on to the documentation on [writing](writing-ladon) and [running](running-ladon) Ladon code. 
 
 ###  Repository Structure
   
@@ -25,6 +21,10 @@ Since these models have that power, it means that they can be a basis for automa
    - `LICENSE.txt`: Authoritative licensing details. 
    - `CHANGELOG`: Per-version framework revision log.
    - `CONTRIBUTING.md`: Specifies the requirements for contributing to the Ladon framework. See the "Contributing to Ladon" section above for complete details.
+
+### Contributing
+
+Want to work on Ladon? Contributions are welcome! Just remember to [follow the guidelines!](contributing-to-ladon)
 
 ### Credits
 
