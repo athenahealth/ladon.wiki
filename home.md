@@ -2,15 +2,16 @@
 
 [![build status](https://gitlab.athenahealth.com/ladon/ladon/badges/master/build.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master) [![coverage report](https://gitlab.athenahealth.com/ladon/ladon/badges/master/coverage.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master)
 
-The Ladon framework provides tools for **modeling** how to use software systems. When you build a Ladon **model** for some piece of software, you are creating an authoritative knowledge base that documents what the software is designed to do, as well as when and how it can do those things. Each model created this way can facilitate interaction with instances of the software it models.
+Ladon provides tools for **modeling** how to use software systems. When you build a Ladon **model** for a piece of software, you are creating a knowledge base documenting what the software is designed to do, as well as when and how it can do those things. As a result, each Ladon model can facilitate interaction the software it models. This is a powerful feature, so Ladon also exposes tools for **automating** software through its models; it enables you not only to automate your software, but also to analyze it by building in powerful observational tools to your automations.
 
-Since these models have that power, it means that they can be a basis for automating that software. For this reason, Ladon also exposes tools for **automating** software through these models. The automations you write in Ladon have access to essential built-in tools for recording empirical observations during execution. 
+The Ladon framework is an attempt to solve a problem; we encourage you to [read up on the philosophy](understanding-ladon) behind the project.
 
 ## Getting Started
 
-We suggest that you [read the Ladon high-level documentation](understanding-ladon) before you install and use the framework, but doing so is not mandatory.
-
-**Prefer to get up and running quickly?** Skip ahead to the [Installing Ladon](installing-ladon) documentation. Once you have Ladon installed, you can move on to the documentation on [writing](writing-ladon) and [running](running-ladon) Ladon code. 
+New to Ladon? Getting bootstrapped is easy:
+- [Install Ladon](installing-ladon)
+- [Write Ladon code](writing-ladon)
+- [Run your Ladon code](running-ladon)
 
 ###  Repository Structure
   
