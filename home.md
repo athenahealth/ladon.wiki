@@ -8,7 +8,7 @@ The Ladon framework is an attempt to solve a problem; we encourage you to [read 
 
 ## Getting Started
 
-New to Ladon? Getting bootstrapped is easy! Simply [install the Ladon framework](installing-ladon). Once you've done this, you can [write some Ladon code](writing-ladon). Once you've done so, you can easily [run your Ladon code](running-ladon)!
+New to Ladon? Simply [install the Ladon framework](installing-ladon). Once you've done this, you can [write some Ladon code](writing-ladon). When you have an **automation** written, [running it is easy](running-ladon)!
 
 ###  Repository Structure
   
