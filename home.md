@@ -8,7 +8,9 @@ Since these models have that power, it means that they can be a basis for automa
 
 ## Getting Started
 
-Ladon was designed to solve a problem; you may find it helpful to learn about that problem and how Ladon attempts to resolve it. [You can read up on the philosophy here](understanding-ladon). Prefer to get up and running quickly? Skip ahead to the [Installing Ladon](installing-ladon) documentation. Once you have Ladon installed, you can move on to the documentation on [writing](writing-ladon) and [running](running-ladon) Ladon code. 
+We suggest that you [read the Ladon high-level documentation](understanding-ladon) before you install and use the framework, but doing so is not mandatory.
+
+**Prefer to get up and running quickly?** Skip ahead to the [Installing Ladon](installing-ladon) documentation. Once you have Ladon installed, you can move on to the documentation on [writing](writing-ladon) and [running](running-ladon) Ladon code. 
 
 ###  Repository Structure
   
