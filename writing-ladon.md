@@ -208,18 +208,14 @@ In either case, you can leverage basically any Ruby code you want (and any gems 
 
 ```ruby
 class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
-      SETUP_PHASE = :setup # name for the setup phase
-      EXECUTE_PHASE = :execute # name for the execute phase
-      TEARDOWN_PHASE = :teardown # name for the teardown phase
 
-      # Defines the phases that MUST run
-      def self.required_phases
-        [EXECUTE_PHASE]
-      end
-
-      # Defines ALL of the phases of this automation, in the order they should be executed
-      def self.all_phases
-        [SETUP_PHASE, EXECUTE_PHASE, TEARDOWN_PHASE]
+      # Defines ALL of the phases of this automation, in the order they should be executed, as well as other metadata.
+      def self.phases
+        [
+          Ladon::Automator::Phase.new(:setup, required: true),
+          Ladon::Automator::Phase.new(:execute, required: true, validator: -> automation { automation.result.success? }),
+          Ladon::Automator::Phase.new(:teardown, required: true)
+        ]
       end
 
       def execute
