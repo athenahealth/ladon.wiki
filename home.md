@@ -2,7 +2,9 @@
 
 [![build status](https://gitlab.athenahealth.com/ladon/ladon/badges/master/build.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master) [![coverage report](https://gitlab.athenahealth.com/ladon/ladon/badges/master/coverage.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master)
 
-Ladon provides tools for **modeling** how to use software systems. When you build a Ladon **model** for a piece of software, you are creating a knowledge base documenting what the software is designed to do, as well as when and how it can do those things. As a result, each Ladon model can facilitate interaction the software it models. This is a powerful feature, so Ladon also exposes tools for **automating** software through its models; it enables you not only to automate your software, but also to analyze it by building in powerful observational tools to your automations.
+Ladon provides tools for **modeling** how to use software systems. When you build a Ladon **model** for a piece of software, you are creating a knowledge base documenting what the software is designed to do, as well as when and how it can do those things. As a result, each Ladon model can facilitate interaction the software it models. 
+
+This is a powerful feature, so Ladon also exposes tools for **automating** software through these models. Automations written using the Ladon framework automatically get a bunch of useful tools built into them, and they also should be more sustainable due to their use of the models you write.
 
 The Ladon framework is an attempt to solve a problem; we encourage you to [read up on the philosophy](understanding-ladon) behind the project.
 
