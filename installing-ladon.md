@@ -3,7 +3,7 @@
 This is simple to do.
 
 1. Install Ruby 2.1+; [RVM](https://rvm.io/rvm/install) is a good tool for the unfamiliar.
-2. Run: `gem install -s http://rubygems.athenahealth.com ladon --prerelease -v "1.0.0.rc.2"`
+2. Run: `gem install -s http://rubygems.athenahealth.com ladon --prerelease -v "1.0.0.rc.3"`
 
 ## Validating an Install
 
