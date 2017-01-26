@@ -1,7 +1,3 @@
-# Ladon Installation Guide
-
-This is a guide on how to install the Ladon framework.
-
 ## Install
 
 This is simple to do.
