@@ -1,4 +1,4 @@
-Ladon designed to help us more completely codify our software. By being more thorough in how we write our code, we will be able to better work with and reason about the software we produce.
+Ladon is designed to help us more completely codify our software. By being more thorough in how we write our code, we will be able to better work with and reason about the software we produce.
 
 ## Table of Contents
 
