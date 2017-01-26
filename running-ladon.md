@@ -17,10 +17,7 @@ ssnow-mbp15:ladon ssnow$ ladon-run -h
 Usage: ladon-run [options]
     -a, --automation PATH            [REQUIRED] Path to the automation script to be executed
     -s, --automation_class NAME      Name of the Automation class to run.
-    -b PHASE_LIST,                   Comma-separated list of phases to enter interactive mode BEFORE running
-        --interactive_before
-    -p PHASE_LIST,                   Comma-separated list of phases to enter interactive mode AFTER running.
-        --interactive_post
+    -i, --interactive PHASE_LIST     Comma-separated list of phase names to enter interactive mode BEFORE running
     -f, --flags FLAGS                Comma-separated list of name:value pairs
     -r, --review                     Pause after automation completes
     -h, --help                       Prints this help message
@@ -44,11 +41,11 @@ The `ladon-run` executable is not merely a tool for running a script and waiting
 
 During interactive mode, you have access to the Automation that `ladon-run` is harnessing, as well as *any component of that Automation*, including its configuration, current result data, underlying model (in the case of `ModelAutomation`s), etc. This is pretty nifty.
 
-This is what the `-r`, `-b`, and `-p` options are designed to facilitate! 
+This is what the `-r` and `-i` options are designed to facilitate! 
 
 The `-r` option will drop you into **interactive mode** after all phases of the `Automation` have completed. This is primarily useful for interrogating Ladon's intermediate representation of the `Automation` result.
 
-The `-b` and `-p` options are similar; if specified, they each require a comma-separated list of `Automation` phase names. These options are for dropping you into **interactive mode** before and after specific phases are processed, respectively. For example, if you want to pause execution after a phase called `config` and before a phase called `cleanup`, you would use `-b cleanup -p config`. **Note:** if you specify an invalid phase name, it will be ignored.
+The `-i` option is similar; if specified, it requires a comma-separated list of `Automation` phase names. This option is for dropping you into **interactive mode** before the specified phases are processed. For example, if you want to pause execution before a phases called `config` and `cleanup`, you would use `-i cleanup,config`. **Note:** if you specify an invalid phase name, it will be ignored.
 
 ##### Interactive Mode Notes
 
