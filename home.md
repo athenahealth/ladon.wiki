@@ -12,7 +12,7 @@ The Ladon framework is an attempt to solve a problem; we encourage you to [read 
 
 New to Ladon? Simply [install the Ladon framework](installing-ladon). Once you've done this, you can [write some Ladon code](writing-ladon). When you have an **automation** written, [running it is easy](running-ladon)!
 
-###  Repository Structure
+####  Repository Structure
   
    - `bin/`: Contains useful executables that are installed onto your path when installing the Ladon framework gem.
    - `lib/`: Contains the Ladon framework source code.
@@ -22,14 +22,14 @@ New to Ladon? Simply [install the Ladon framework](installing-ladon). Once you'v
    - `CHANGELOG`: Per-version framework revision log.
    - `CONTRIBUTING.md`: Specifies the requirements for contributing to the Ladon framework. See the "Contributing to Ladon" section above for complete details.
 
-### Contributing
+#### Contributing
 
 Want to work on Ladon? Contributions are welcome! Just remember to [follow the guidelines!](contributing-to-ladon)
 
-### Credits
+## Credits
 
 Ladon was architected and implemented at **athenahealth** by [Snow](https://github.com/imjonsnooow).
 
-### License
+## License
 
 See [LICENSE.txt](LICENSE.txt) for authoritative licensing details.   
