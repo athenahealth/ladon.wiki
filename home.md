@@ -6,11 +6,11 @@ Ladon provides tools for **modeling** how to use software systems. When you buil
 
 This is a powerful feature, so Ladon also exposes tools for **automating** software through these models. Automations written using the Ladon framework automatically get a bunch of useful tools built into them, and they also should be more sustainable due to their use of the models you write.
 
-The Ladon framework is an attempt to solve a problem; we encourage you to [read up on the philosophy](understanding-ladon) behind the project.
-
 ## Getting Started
 
 New to Ladon? Simply [install the Ladon framework](installing-ladon). Once you've done this, you can [write some Ladon code](writing-ladon). When you have an **automation** written, [running it is easy](running-ladon)!
+
+The Ladon framework was created to solve make end-to-end automation feasible; we encourage you to [read up on the philosophy](understanding-ladon) behind the project.
 
 ####  Repository Structure
   
