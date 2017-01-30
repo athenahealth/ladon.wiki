@@ -1,8 +1,4 @@
-# Ladon Philosophy
-
-Software is **complicated**. We and our users can agree upon that, but that is sadly often where our agreement ends. We can rarely find common ground on fundamentals such as *what it does*, *how it works*, and even *whether it works.* 
-
-This doesn't appear to be rooted in any lack of talent, drive, or passion on the part of software creators. This predicament must then be caused by some breakdown in our processes. The idea that we need to improve how we work isn't new: software development methodologies such as **Agile** and **Scrum** are pervasive in our industry. However, the conflict between software creator and consumer persists.
+We and our users agree: software is **complicated**. Sadly, our agreements often end there - we can rarely find common ground on fundamentals such as *what it does*, *how it works*, and even *whether it works.* 
 
 Enter **Ladon**, which attempts to address one major issue: how we construct and maintain our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and functional deficiencies in that software.
 
