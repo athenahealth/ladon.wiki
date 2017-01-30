@@ -26,27 +26,17 @@ As Google mentions in its advice, end-to-end (**E2E**) testing is hard because o
 
 What we don't see in that blog post is an attempt at solving these challenges; instead, the it simply claims that "E2E is too hard, do unit tests instead." However, **unit tests and E2E tests are not alternatives, they are complements.** Each serves its own purpose, and tests the software at a different scope, looking for different types of issues.
 
-Ultimately, the problem we must solve is **our broken mindset.** The *symptoms* mentioned above persist, so we must continue to improve how we test our stuff. 
+Ultimately, the problem we must solve is **our broken mindset.** The **symptoms** mentioned above persist, so we must continue to improve how we test our products. 
 
 ## Our Solution
 
-**Ladon** is built on a single core premise: *as engineers, we must attempt to resolve these difficulties, rather than giving up and shying away from them.* E2E testing seems like a really good idea, and **Ladon** is not willing to give up on that idea just because no one has figured it out yet.
+**Ladon** is built on a single core premise: *as engineers, we must attempt to resolve these difficulties, rather than giving up and shying away from them.* E2E testing seems like a really good idea, and **Ladon** is not willing to give up on that idea just because no one has figured it out yet. In order to establish a fast, reliable, impactful approach to end-to-end testing, Ladon learns from what makes **unit testing** work so well: code integration and surrounding structure. 
 
-Hard truth: our approach to writing software and testing it is broken and ineffective. We relegate the highest class of testing to the lowest status possible, railing against it because it doesn't seem to serve its purpose very well. As a result, we barely (if at all) test the software as a whole, but rather as a set of discrete parts. These separately tested parts give us a warm, happy feeling, but don't actually prove anything about the software we've written. The lack of all-encompassing tests for the software leads to a low quality software product.
+When a unit test fails, we can triage it quickly and effectively because it binds directly to the code it is testing. The code establishes structure that helps us reason about what happened and why. In the E2E case, we typically bind to the product, not the code! When the code changes, the product does as well; in contrast, the E2E test becomes inaccurate because it is testing against a now-outdated specification of how it thinks the *product* is structured.
 
-This creates a vicious cycle. As the software quality sinks, the degree of difficulty in testing it increases dramatically; sound testing becomes more and more unattainable, and the quality of our software continues to plummet.
-
-Ladon is an attempt to resolve this crisis, by establishing a simple two-part philosophy:
-1. Your product **must** be tested as a complete system
-2. Your software product and its tests form a symbiotic entity that is only as good as the weakest component
-
-The Ladon framework allows us to better and more thoroughly define the architecture of our software systems. With more structured, complete definitions of our software, we can write better, more stable automations of that software (example: tests!). By using the Ladon framework, you will establish a paradigm for better understanding and reasoning about your software, thus enabling you to create more maintainable and reliable software!
-
-The Ladon framework consists of two components:
-* `Modeler` allows you to codify software structure, in the form of **graph-based models**
-* `Automator` allows you to automate software using your `Modeler`-based models
-
-We can leverage Ladon to create better software, and as a result, we can create better automation of that software.
+Ladon tries to make E2E tests more like unit tests. It consists of two tools that allow us to achieve this goal:
+- `Modeler` allows you to code "**models**" of your software, which can be integrated with lower level code and define system-level rules and structures
+- `Automator` - allows you to write "**automations**" that consume your software via scripted interaction with your **models**
 
 ---------------------------------------
 
