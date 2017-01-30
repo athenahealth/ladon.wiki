@@ -8,7 +8,7 @@ Ladon provides the tools needed to model how software is meant to be used. Each 
 
 New to Ladon? Simply [install the Ladon framework](installing-ladon). Once you've done this, you can [write some Ladon code](writing-ladon). When you have an **automation** written, [running it is easy](running-ladon)!
 
-The Ladon framework was created to solve make end-to-end automation feasible; we encourage you to [read up on the philosophy](ladon-philosophy) behind the project.
+The Ladon framework is an attempt to make end-to-end automation feasible; we encourage you to [read up on the philosophy](ladon-philosophy) behind the project.
 
 ####  Repository Structure
   
