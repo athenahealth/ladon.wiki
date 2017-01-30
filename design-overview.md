@@ -1,6 +1,6 @@
 This page is a crash course in the design of Ladon's `Modeler` and `Automator` components.
 
-## Ladon Design: `Modeler`
+## Design Overview: `Modeler`
 
 We can use `Modeler` to build **models** of our software.
 
@@ -38,11 +38,11 @@ Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented de
 
 -----------------------------------------------------------
 
-## Ladon Automations
+## Design Overview: `Automator`
 
 This page discusses the Ladon approach to automation.
 
-## What is automation?
+### What are Ladon Automations?
 
 Automation is the process of reducing the need for manual involvement in performing an activity. In other words, it is the process of operating something automatically, without requiring human intervention. In context of software, automation is the process of teaching a computer how to do something without a user controlling it. There are many classes of automation upon which we rely in software development, such as automated testing and automated deployment. 
 
