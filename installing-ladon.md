@@ -18,4 +18,4 @@ If step 4 works, you're ready to go!
 
 ---------------------------------------
 
-**Next:** [Writing Ladon](writing-ladon) 
+**Next:** [read the design overview](design-overview). *Feeling bold?* Skip to the ["writing Ladon" overview](writing-ladon). 
