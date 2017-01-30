@@ -19,22 +19,18 @@ We are responsible for writing not only testable code, but also testable product
 
 ## The Problem We Must Solve
 
-As Google claims in the above post, end-to-end testing is hard to do well. However, the post does not seem interested in figuring out how to address the challenges that make this type of testing difficult. Instead, it quickly attempts to make the following argument:
+As Google mentions in its advice, end-to-end (**E2E**) testing is hard because of some inherent challenges:
+- E2E tests are slow
+- E2E tests are unreliable
+- E2E tests do not isolate failures
 
-> The True Value of Tests: A failing test does not directly benefit the user. [...] A bug fix directly benefits the user
+What we don't see in that blog post is an attempt at solving these challenges; instead, the it simply claims that "E2E is too hard, do unit tests instead." However, **unit tests and E2E tests are not alternatives, they are complements.** Each serves its own purpose, and tests the software at a different scope, looking for different types of issues.
 
-This frame of mind is **the problem we must solve.** 
-
-The **true** value of a test is the knowledge you gain from running the test. What Google has identified is a set of common challenges to **realizing** the value of that knowledge: 
-- **flaky tests**, which result in partial or incorrect knowledge
-- **slow feedback loops**, which reduce our ability to act on knowledge in a timely manner
-- **maintainability problems**, which reduce the ROI proposition of testing for the business
-
-When these challenges are not solved well, they result in ineffective tests that don't surface valuable knowledge. However, refusing to test because your tests are flawed is like refusing to drink water because because your cups and pipes leak: that goal still has value, you just haven't built for yourself the means to achieve it. 
-
-To put it bluntly: either your product is testable and your tests suck, or you have an untestable product. The responsibility for addressing these challenges lies with us, not with our users. 
+Ultimately, the problem we must solve is **our broken mindset.** The *symptoms* mentioned above persist, so we must continue to improve how we test our stuff. 
 
 ## Our Solution
+
+**Ladon** is built on a single core premise: *as engineers, we must attempt to resolve these difficulties, rather than giving up and shying away from them.* E2E testing seems like a really good idea, and **Ladon** is not willing to give up on that idea just because no one has figured it out yet.
 
 Hard truth: our approach to writing software and testing it is broken and ineffective. We relegate the highest class of testing to the lowest status possible, railing against it because it doesn't seem to serve its purpose very well. As a result, we barely (if at all) test the software as a whole, but rather as a set of discrete parts. These separately tested parts give us a warm, happy feeling, but don't actually prove anything about the software we've written. The lack of all-encompassing tests for the software leads to a low quality software product.
 
