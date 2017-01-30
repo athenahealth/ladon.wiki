@@ -15,9 +15,7 @@ These problems are cornerstones of the modern software experience for users.
 
 ## The Root Cause
 
-It is our responsibility to write not only testable code, but also testable products. If we create software and we cannot reason about it and prove its quality in end-to-end contexts, then we have not written good software, and we cannot claim we have solved the problem we are trying to address. 
-
-Why should those issues listed above ever reach our users? We create the software, we deploy it, we maintain it, and in many cases, we charge for it. It is our responsibility to know that the software is safe, secure, performant, and effective. Despite this being the obvious "right thing to do", [even the biggest in our industry prefer to pass on this part of the job](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html).
+We are responsible for writing not only testable code, but also testable products. If we create software and we cannot prove its quality and correctness in end-to-end contexts, then we have not written good software, and we cannot claim we have solved the problem we are trying to address. [As evidenced by Google's advice](https://testing.googleblog.com/2015/04/just-say-no-to-more-end-to-end-tests.html), we aim to allocate a mere 10% of our testing strategy to testing our complete product. *No wonder we have bad software!*
 
 ## The Problem We Must Solve
 
