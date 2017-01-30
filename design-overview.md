@@ -36,6 +36,8 @@ Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented de
 
  Only when a graph model is being **executed** is it a finite state machine, and so only in these circumstances is there an actual **instance** of a state. 
 
+-----------------------------------------------------------
+
 ## Ladon Automations
 
 This page discusses the Ladon approach to automation.
