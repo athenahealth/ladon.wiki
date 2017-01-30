@@ -4,37 +4,25 @@ This page is a crash course in the design of Ladon's `Modeler` and `Automator` c
 
 We can use `Modeler` to build **models** of our software.
 
-### What are Ladon Models?
+### What is a Ladon "Model"?
 
-Ladon establishes an approach to top-down software system design, as opposed to the bottom-up approach that is currently commonplace. Ladon's opinion is that the "top level" of a software's architecture is the description of the features it exposes and the conditions under which those features are available. 
+A Ladon **model** is a codification of the structure and behavior of a software system. As a user might ask, "What does it do, when can it do it, and how can it do it?" A Ladon model answers all of these questions, and actually becomes a tool through which you can interact with the software it models.
 
-In other words, Ladon models are a means to capture the essence of the software. Let's call this a **feature architecture**, for lack of awareness of a better term. 
+#### Graphs / Finite State Machines
 
-As a user might ask, "What does it do and when can it do it?"
+[All code forms a graph at runtime](https://en.wikipedia.org/wiki/Control_flow_graph); Ladon believes that software **systems** also form a graph. This is [not a new idea](https://en.wikipedia.org/wiki/UML_state_machine), but is one that Ladon expands upon significantly.
 
-#### Graphical Representations
+> What does [the software] do, when can it do it, and how can it do it?
 
-If this **feature architecture** is truly the "top level" description of the software system, then it should appear similar in structure to the system itself. All software is a graph - the code we write forms a system of connected things. Look no further than *UML* and *asm* for proof: the former is a language that relies heavily on graphical representations for describing high-level software system architectures, while the latter is low-level machine code that is typically visualized as a graph.
-
-It appears that the **feature architecture** maps nicely into a graphical format: the **nodes** describe the states the software can be in and the **edges** describe the ways the system can transition between those states.
-
-#### Finite State Machines
-
-When software is in a given state, it exposes a certain set of features to whomever or whatever is consuming the software. Further, when the consumer leverages one of the available features, the software may either remain in its current state, or transition into a new state.
-
-Graphs, states, transitions...this should sound familiar: these terms fit the **finite state machine** concept perfectly! In fact, from the perspective of the consumer, the software **is a finite state machine.** [UML appears to have come to this conclusion as well!](https://en.wikipedia.org/wiki/UML_state_machine)
-
-When a Ladon model is "at rest", it is a plain old graph: the model as it exists in code is no more than a graphical representation of the software it models. But we can execute code, so it stands to reason that we should be able to execute these models! In fact, Ladon provides the ability to harness a Ladon model and execute through it. When using this feature, the graph effectively becomes a finite state machine!
-
-This feature of Ladon models is what sets Ladon apart from UML and other system design and modeling tools -- where static diagrams provide no functionality or stability, Ladon-style models can provide both! Ladon models establish not only a language for describing **feature architecture**, but also a structured means by which we can encode actions against that language.
-
-**Note:** *because the distinction between graph and finite state machine is so blurred, Ladon uses the terms node/state and edge/transition are used interchangeably. Sorry about that.*
+If we look at the software like a user, we realize that the software is simply a **finite state machine**:
+- The **states** represent sets of features that the software can currently perform
+- The **transitions** represent the rules that dictate when and how to move between **states**
 
 #### Object Oriented
 
-Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented design: states and transitions are described as **classes**. This approach gives Ladon users great flexibility in designing models and classifying various aspects of the feature architecture. For example, you can imagine there exist many varieties of both states (waiting, processing, locked, etc) and transitions (internal, weighted, two-way, etc).
+When such a model is "at rest", it forms a *graph*; when we *use* the model to do something, it becomes a *finite state machine*.
 
- Only when a graph model is being **executed** is it a finite state machine, and so only in these circumstances is there an actual **instance** of a state. 
+Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented design: states and transitions in Ladon models are described as **classes**. This approach gives Ladon users great flexibility in designing their models and capturing system behaviors. When you "power on" your Ladon model, these classes are instantiated into objects that are best positioned to interact with your software.
 
 -----------------------------------------------------------
 
@@ -42,7 +30,7 @@ Ladon is implemented in Ruby, so it takes advantage of Ruby's object-oriented de
 
 This page discusses the Ladon approach to automation.
 
-### What are Ladon Automations?
+### What is a Ladon "Automation"?
 
 Automation is the process of reducing the need for manual involvement in performing an activity. In other words, it is the process of operating something automatically, without requiring human intervention. In context of software, automation is the process of teaching a computer how to do something without a user controlling it. There are many classes of automation upon which we rely in software development, such as automated testing and automated deployment. 
 
