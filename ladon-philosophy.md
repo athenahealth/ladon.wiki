@@ -4,14 +4,14 @@ Enter **Ladon**, which identifies and addresses limitations in how we construct 
 
 ## The Symptoms
 
-There's no point in trying to point out a problem if you don't have any evidence that the problem exists. I don't think any reasonable person in our industry would claim our software is perfect, but consider the wealth of flaws and issues we send downstream to our users:
+Consider the wealth of flaws and issues we send downstream to our users:
 * Bugs
 * Security vulnerabilities and breaches
 * Undocumented and confusing UX
 * Rapid, unpredictable, and often significant UX-breaking changes
 * Slow, overburdened, and/or ineffective customer support
 
-These problems are cornerstones of the software consumption experience -- even in the case of "pop software."
+These problems are cornerstones of the modern software experience for users.
 
 ## The Root Cause
 
