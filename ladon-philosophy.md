@@ -1,6 +1,6 @@
 We and our users agree: software is **complicated**. Sadly, our agreements often end there - we can rarely find common ground on fundamentals such as *what it does*, *how it works*, and even *whether it works.* 
 
-Enter **Ladon**, which attempts to address one major issue: how we construct and maintain our software is fundamentally flawed, to the point where we cannot feasibly reason about and work with the software we create. Our inability to comprehend, understand, and control our software is the root cause of countless quality and functional deficiencies in that software.
+Enter **Ladon**, which identifies and addresses limitations in how we construct and maintain our software. These limitations reduce our ability to reason about and work with the software we create, causing countless quality issues and functional deficiencies in our software.
 
 ## The Symptoms
 
