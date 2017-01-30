@@ -15,8 +15,8 @@ A Ladon **model** is a codification of the structure and behavior of a software 
 > What does [the software] do, when can it do it, and how can it do it?
 
 If we look at the software like a user, we realize that the software is simply a **finite state machine**:
-- The **states** represent sets of features that the software can currently perform
-- The **transitions** represent the rules that dictate when and how to move between **states**
+- Each **state** represents a set of features that the software can currently perform
+- Each **transition** represents a rule that dictates when and how to move from the current state to another state
 
 #### Object Oriented
 
