@@ -4,14 +4,11 @@ Enter **Ladon**, which identifies and addresses limitations in how we construct 
 
 ## The Symptoms
 
-Consider the wealth of flaws and issues we send downstream to our users:
+Consider the wealth of flaws and issues that define the modern software experience for users:
 * Bugs
 * Security vulnerabilities and breaches
 * Undocumented and confusing UX
 * Rapid, unpredictable, and often significant UX-breaking changes
-* Slow, overburdened, and/or ineffective customer support
-
-These problems are cornerstones of the modern software experience for users.
 
 ## The Root Cause
 
