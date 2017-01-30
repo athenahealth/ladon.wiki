@@ -37,4 +37,4 @@ Ladon tries to make E2E tests more like unit tests. It consists of two tools tha
 
 ---------------------------------------
 
-**Next:** [Ladon Modeling Overview](ladon-models) 
+**Next:** review the [High-Level Design](design-overview), or move on to the [overview on writing Ladon code](writing-ladon). 
