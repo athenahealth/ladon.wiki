@@ -9,7 +9,7 @@ Ladon provides the tools needed to model how software is meant to be used. Each 
 New to Ladon? Simply [install the Ladon framework](installing-ladon). 
 
 Once you've done this:
-- [Read up on the philosophy](ladon-philosophy) behind the project (optional, but highly encouraged)
+- Read up on the [Ladon philosophy](ladon-philosophy) and the [framework design overview](design-overview)
 - [Write](writing-ladon) then [run](running-ladon) some Ladon code
 
 
