@@ -10,9 +10,7 @@ A Ladon **model** is a codification of the structure and behavior of a software 
 
 #### Graphical Representation / Finite State Machine
 
-[All code forms a graph at runtime](https://en.wikipedia.org/wiki/Control_flow_graph); Ladon believes that software **systems** also form a graph. This is [not a new idea](https://en.wikipedia.org/wiki/UML_state_machine), but is one that Ladon expands upon significantly.
-
-> What does [the software] do, when can it do it, and how can it do it?
+[All code forms a graph at runtime](https://en.wikipedia.org/wiki/Control_flow_graph); Ladon believes that software *systems* also form a graph. This is [not a new idea](https://en.wikipedia.org/wiki/UML_state_machine), but is one that Ladon expands upon significantly.
 
 If we look at the software like a user, we realize that the software is simply a **finite state machine**:
 - Each **state** represents a set of features that the software can currently perform
@@ -57,10 +55,6 @@ Every `Automation` requires a configuration object for instantiation. This is tr
 #### Phase-based Design
 
 Ladon believes that every automation consists of discrete **phases** of operation, each phase having a purpose it is trying to fulfill. For this reason, Ladon `Automation`s codify their phase plan and implement those phases. When an automation is executed, these phases are triggered in the order explicitly defined within the Automation. This affords us the ability to specify a concrete automation plan that is easy to reason about and follow.
-
-
-
-
 
 #### Noise Reductive
 
