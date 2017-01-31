@@ -220,7 +220,7 @@ class LoginAndLogout < Ladon::Automator::Automation # or ModelAutomation
         @result.record_data(KEY, DATA)
 
         # see the Logger API docs for other supported log levels
-        @log.warn('Some message here') 
+        @logger.warn('Some message here') 
 
         # will record begin/end time observed when running the given code block
         @timer.for('Some label here') { some_code_here }
