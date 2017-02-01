@@ -2,6 +2,7 @@
 
 [![build status](https://gitlab.athenahealth.com/ladon/ladon/badges/master/build.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master) [![coverage report](https://gitlab.athenahealth.com/ladon/ladon/badges/master/coverage.svg)](https://gitlab.athenahealth.com/ladon/ladon/commits/master)
 
+ 
 Ladon provides the tools needed to model how software is meant to be used. Each Ladon **model** can be used to operate the software it represents, giving you a powerful and sustainable approach to writing **automations** that harness your software.
 
 ## Getting Started
