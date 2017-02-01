@@ -17,9 +17,9 @@ ssnow-mbp15:ladon ssnow$ ladon-run -h
 Usage: ladon-run [options]
     -a, --automation PATH            [REQUIRED] Path to the automation script to be executed
     -s, --automation_class NAME      Name of the Automation class to run.
-    -i, --interactive PHASE_LIST     Comma-separated list of phase names to enter interactive mode BEFORE running
+    -i, --interactive PHASE_LIST     Comma-separated list of phase names to enter **interactive mode** prior to running
     -f, --flags FLAGS                Comma-separated list of name:value pairs
-    -r, --review                     Pause after automation completes
+    -r, --review                     Enter **interactive mode** after execution completes
     -h, --help                       Prints this help message
 ```
 
