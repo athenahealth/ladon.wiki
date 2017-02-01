@@ -80,17 +80,17 @@ class LoginPage < WebPageState
     end
 
     # tell your transition when the current state can make this transition
-    t.when(&:can_try_to_log_in?)
+    t.when(&:can_attempt_login?)
 
     # tell your transition what needs to happen to make the software change to the target state
-    t.by(&:try_to_log_in)
+    t.by(&:attempt_login)
   end
 
-  def can_try_to_log_in?
+  def can_attempt_login?
     # implementation goes here...
   end
 
-  def try_to_log_in
+  def attempt_login
     # implementation goes here...
   end
 end
@@ -115,10 +115,10 @@ class LoginPage < WebPageState
         transition.target_identifier { DashboardPage }
 
         # tell your transition when the current state can make this transition
-        transition.when(&:can_try_to_log_in?)
+        transition.when(&:can_attempt_login?)
 
         # tell your transition what needs to happen to make the software change to the target state
-        transition.by(&:try_to_log_in)
+        transition.by(&:attempt_login)
       end
     ]
   end
