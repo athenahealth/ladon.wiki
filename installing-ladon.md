@@ -3,7 +3,7 @@
 This is simple to do.
 
 1. Install Ruby 2.1+; [RVM](https://rvm.io/rvm/install) is a good tool for the unfamiliar.
-  - **Windows Note:** to install RVM, you have to do nonsense with Cygwin. Consider using [RubyInstaller](http://rubyinstaller.org/downloads/); make sure you install using a 2.1+ version!
+  - **Windows Note:** to install RVM, you have to do nonsense with Cygwin. Consider using [RubyInstaller](http://rubyinstaller.org/downloads/) instead; make sure you install using a 2.1+ version!
 2. Run: `gem install -s http://rubygems.athenahealth.com ladon --prerelease -v "1.0.0.rc.3"`
 
 ## Validating an Install
