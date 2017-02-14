@@ -21,7 +21,7 @@ Usage: ladon-run [options]
     -f, --flags FLAGS                Flags to give the target automation. Comma-separated list of name:value pairs; may be repeated.
     -r, --review                     Use Pry to review after target automation completes
     -p, --result_file_path PATH      File to store the formatted Result data of the ladon-run Automation
-        --formatter FMT              Formatting method to call on Result for output (ex: to_s)
+        --formatter FMT              Formatting method to call on the Result of ladon-run for output (ex: to_s)
     -h, --help                       Prints this help message
 ```
 
