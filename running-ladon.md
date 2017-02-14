@@ -15,11 +15,13 @@ If you've already installed `ladon`, go ahead and try it now: `ladon-run -h`. Th
 ```bash
 ssnow-mbp15:ladon ssnow$ ladon-run -h
 Usage: ladon-run [options]
-    -a, --automation PATH            [REQUIRED] Path to the automation script (relative to the current working directory) to execute
-    -s, --automation_class NAME      Name of the Automation class to run.
-    -i, --interactive PHASE_LIST     Comma-separated list of phase names to enter interactive mode prior to running
-    -f, --flags FLAGS                Comma-separated list of name:value pairs
-    -r, --review                     Enter interactive mode after execution completes
+    -a, --automation PATH            [REQUIRED] Path to the target automation script to be executed
+    -s, --automation_class NAME      Name of the target Automation class to run.
+    -i, --interactive PHASE_LIST     Comma-separated list of phase names to enter interactive mode BEFORE running
+    -f, --flags FLAGS                Flags to give the target automation. Comma-separated list of name:value pairs; may be repeated.
+    -r, --review                     Use Pry to review after target automation completes
+    -p, --result_file_path PATH      File to store target's formatted Result data
+        --formatter FMT              Formatting method to call on target's Result for output (ex: to_s)
     -h, --help                       Prints this help message
 ```
 
