@@ -50,7 +50,7 @@ As with Ladon models, Ladon automations are defined as classes. When executed, y
 
 #### Explicitly Configured
 
-Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with, helping us better isolate the external input required to complete any given automation.
+Every `Automation` requires a configuration object for instantiation. This is tracked so we know exactly what external configuration the automation was spawned with, helping us better isolate the external input required to complete any given automation. Ladons *Flag* system helps you track and understand the external inputs required to make your `Automation`s go.
 
 #### Phase-based Design
 
