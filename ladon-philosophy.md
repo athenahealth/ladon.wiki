@@ -21,9 +21,9 @@ As Google mentions in its advice, end-to-end (**E2E**) testing is hard because o
 - E2E tests are unreliable
 - E2E tests do not isolate failures
 
-What we don't see in that blog post is an attempt at solving these challenges; instead, the it simply claims that "E2E is too hard, do unit tests instead." However, **unit tests and E2E tests are not alternatives, they are complements.** Each serves its own purpose, and tests the software at a different scope, looking for different types of issues.
+What we don't see in that blog post is an attempt at solving these challenges; instead, the it simply claims that "E2E is too hard, do unit tests instead." However, unit tests and E2E tests are not alternatives, they are _complements_. Each serves its own purpose, and tests the software at a different scope, looking for different types of issues.
 
-Ultimately, the problem we must solve is **our broken mindset.** The **symptoms** mentioned above persist, so we must continue to improve how we test our products. 
+Ultimately, the problem we must solve is **our broken mindset.** The symptoms mentioned above persist, so we must continue to improve how we test our products. 
 
 ## Our Solution
 
