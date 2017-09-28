@@ -19,9 +19,8 @@ Once you've done this:
    - `lib/`: Contains the Ladon framework source code.
    - `spec/`: RSpec BDD-style test implementations for the Ladon framework `lib/` code.
    - `README.md`: The project's README, you rascal. You knew that.
-   - `LICENSE.txt`: Authoritative licensing details. 
+   - `LICENSE`: Authoritative licensing details. 
    - `CHANGELOG`: Per-version framework revision log.
-   - `CONTRIBUTING.md`: Specifies the requirements for contributing to the Ladon framework. See the "Contributing to Ladon" section above for complete details.
 
 #### Contributing
 
@@ -29,8 +28,10 @@ Want to work on Ladon? Contributions are welcome! Just remember to [follow the g
 
 ## Credits
 
-Ladon was architected and implemented at **athenahealth** by [Snow](https://github.com/imjonsnooow).
+Ladon was architected and implemented at athenahealth, Inc. by [Shayne Snow](https://github.com/imjonsnooow).
 
 ## License
 
-See [LICENSE.txt](LICENSE.txt) for authoritative licensing details.   
+Copyright 2017 athenahealth, Inc.
+
+Licensed under the Apache License, Version 2.0 (the "License"). Refer to [LICENSE](LICENSE) for authoritative licensing details.
